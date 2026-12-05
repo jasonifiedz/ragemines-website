@@ -2182,6 +2182,7 @@ svg {
 [data-theme="ocean"] { --world-accent: #348ed8; }
 [data-theme="desert"] { --world-accent: #d5a448; }
 [data-theme="space"] { --world-accent: #7c7ff0; }
+[data-theme="cyber"] { --world-accent: #00c2d1; }
 [data-theme="magic"] { --world-accent: #cf68e5; }
 
 [data-theme="magic"] .world-visual.has-image img {

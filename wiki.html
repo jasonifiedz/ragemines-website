@@ -209,7 +209,7 @@
             </a>
           </div>
           <div class="hero-meta" aria-label="Wiki status">
-            <span><strong>13</strong> world entries</span>
+            <span><strong>14</strong> world entries</span>
             <span><strong>4</strong> server events</span>
             <span><strong>Always</strong> expanding</span>
             <span><strong>Credit</strong> <button class="hero-credit" type="button" data-copy="yuukinochan" data-tooltip="@yuukinochan" title="@yuukinochan" aria-label="Copy yuukinochan">UniqueMemory</button></span>
@@ -1089,7 +1089,7 @@
               <h2>Main Worlds</h2>
               <p>Explore each permanent RageMines world in progression order.</p>
             </div>
-            <span class="section-count">10 worlds</span>
+            <span class="section-count">11 worlds</span>
           </div>
 
           <div class="world-grid">
@@ -1233,15 +1233,28 @@
               </div>
             </article>
 
-            <article class="world-card is-unreleased" data-theme="space" data-search-item data-search="space stars main world coming soon unreleased mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="space" data-search-item data-search="space stars main world available mobs bosses apocalypse resources requirements tips screenshots">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/space.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
-                <div class="world-title-row"><h3>Space</h3><span class="badge badge-coming">Coming Soon</span></div>
-                <p class="world-description">This world has not been released yet. Official information will appear here when available.</p>
+                <div class="world-title-row"><h3>Space</h3><span class="badge badge-available">Available</span></div>
+                <p class="world-description">World overview and progression details will be documented here.</p>
                 <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
+                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Apocalypse</small></div>
+                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
+                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="world-card" data-theme="cyber" data-search-item data-search="cyber robots main world available mobs bosses megabot gunner rat swordman rat resources requirements tips screenshots">
+              <div class="world-visual"></div>
+              <div class="world-card-body">
+                <div class="world-title-row"><h3>Cyber</h3><span class="badge badge-available">Available</span></div>
+                <p class="world-description">World overview and progression details will be documented here.</p>
+                <div class="placeholder-grid">
+                  <div class="content-slot"><span>Mobs</span><small>Gunner Rat, Swordman Rat</small></div><div class="content-slot"><span>Bosses</span><small>Megabot</small></div>
                   <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
                   <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
                 </div>
@@ -1947,6 +1960,8 @@
                 <a href="#boss-world-oblivion"><svg aria-hidden="true"><use href="#icon-swords"></use></svg>Oblivion</a>
                 <a href="#boss-world-ocean"><svg aria-hidden="true"><use href="#icon-fish"></use></svg>Ocean</a>
                 <a href="#boss-world-desert"><svg aria-hidden="true"><use href="#icon-map"></use></svg>Desert</a>
+                <a href="#boss-world-space"><svg aria-hidden="true"><use href="#icon-compass"></use></svg>Space</a>
+                <a href="#boss-world-cyber"><svg aria-hidden="true"><use href="#icon-shield"></use></svg>Cyber</a>
                 <a href="#bosses-general-tips"><svg aria-hidden="true"><use href="#icon-compass"></use></svg>Tips</a>
               </nav>
             </aside>
@@ -1976,7 +1991,7 @@
                 </div>
               </article>
 
-              <article class="bosses-section" id="bosses-progression" data-search-item data-search="world progression overview table enemy bosses minibosses mobs overworld cave sakura iceworld inferno aether oblivion ocean desert">
+              <article class="bosses-section" id="bosses-progression" data-search-item data-search="world progression overview table enemy bosses minibosses mobs overworld cave sakura iceworld inferno aether oblivion ocean desert space cyber">
                 <div class="bosses-section-heading">
                   <span class="bosses-section-number">02</span>
                   <div>
@@ -1998,6 +2013,8 @@
                       <tr><td>Oblivion</td><td>Abyssal Knight</td><td>None</td><td>None</td></tr>
                       <tr><td>Ocean</td><td>Neptune</td><td>Lobster, Big Fih</td><td>None</td></tr>
                       <tr><td>Desert</td><td>A Dog</td><td>Desert Golem</td><td>Scorpion, Worm</td></tr>
+                      <tr><td>Space</td><td>Apocalypse</td><td>None</td><td>None</td></tr>
+                      <tr><td>Cyber</td><td>Megabot</td><td>None</td><td>Gunner Rat, Swordman Rat</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -2443,6 +2460,68 @@
                         <p>A Dog is a hard Desert boss built around heavy melee pressure and repeated movement checks.</p>
                         <div class="attack-grid"><div><span>Attack</span><strong>Heavy melee attacks</strong><p>Do not overstay after attacking.</p></div><div><span>Area</span><strong>Ground Slam</strong><p>Back away from the impact.</p></div><div><span>Movement</span><strong>Fire Jump Back</strong><p>Watch for the reposition after fire pressure.</p></div><div><span>Gap close</span><strong>Leap Attack</strong><p>Keep healing ready through the fight.</p></div></div>
                         <aside class="enemy-strategy"><span>Strategy</span><p>Fight by repeatedly moving in and out between attacks. Keep healing throughout the fight.</p></aside>
+                      </div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="boss-world-detail" id="boss-world-space" open data-theme="space" data-search-item data-search="space apocalypse boss slowness white void void storm black hole beam">
+                  <summary>
+                    <span class="boss-world-icon">10</span>
+                    <span><small>World progression</small><strong>Space</strong></span>
+                    <span class="boss-world-count">1 enemy</span>
+                    <svg class="boss-world-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+                  </summary>
+                  <div class="boss-world-body enemy-card-grid">
+                    <article class="enemy-card enemy-card-wide" id="enemy-apocalypse" data-search-item data-search="apocalypse space boss slowness white void void storm black hole buildings collapse black star field combo grab uppercut beam">
+                      <div class="enemy-card-copy">
+                        <div class="enemy-card-top">
+                          <div><span class="card-kicker">Space Boss</span><h4>Apocalypse</h4></div>
+                          <div class="enemy-badge-row"><span class="enemy-type-badge boss">Boss</span></div>
+                        </div>
+                        <p>Apocalypse is the Space boss. It slows nearby players and uses a rotating set of void-themed attacks.</p>
+                        <div class="attack-grid"><div><span>Debuff</span><strong>Slowness aura</strong><p>Players within 20 blocks are slowed.</p></div><div><span>Area</span><strong>White Void, Void Storm, Black Hole</strong><p>Void-based area attacks that cycle throughout the fight.</p></div><div><span>Area</span><strong>Buildings Collapse, Black Star Field</strong><p>Large area attacks, so watch the ground and sky.</p></div><div><span>Melee</span><strong>Combo, Grab, Uppercut</strong><p>Close-range attacks used while it chases you.</p></div><div><span>Ranged</span><strong>Beam</strong><p>A long-range beam attack.</p></div></div>
+                      </div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="boss-world-detail" id="boss-world-cyber" open data-theme="cyber" data-search-item data-search="cyber megabot gunner rat swordman rat boss mobs">
+                  <summary>
+                    <span class="boss-world-icon">11</span>
+                    <span><small>World progression</small><strong>Cyber</strong></span>
+                    <span class="boss-world-count">3 enemies</span>
+                    <svg class="boss-world-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+                  </summary>
+                  <div class="boss-world-body enemy-card-grid">
+                    <article class="enemy-card enemy-card-wide" id="enemy-megabot" data-search-item data-search="megabot cyber boss robot cannon missile mega laser stomp lightning acid rain summon">
+                      <div class="enemy-card-copy">
+                        <div class="enemy-card-top">
+                          <div><span class="card-kicker">Cyber Boss</span><h4>Megabot</h4></div>
+                          <div class="enemy-badge-row"><span class="enemy-type-badge boss">Boss</span></div>
+                        </div>
+                        <p>Megabot is the Cyber boss, a giant robot that fights with heavy ranged weapons and stomps.</p>
+                        <div class="attack-grid"><div><span>Ranged</span><strong>Cannon shots and Missiles</strong><p>Keep moving to avoid incoming projectiles.</p></div><div><span>Beam</span><strong>360 Mega Laser</strong><p>A laser sweeping all around the boss.</p></div><div><span>Area</span><strong>Stomp, Lightning Bolts, Acid Rain</strong><p>Area attacks that punish standing still.</p></div><div><span>Summon</span><strong>Minions</strong><p>Megabot can summon smaller enemies during the fight.</p></div></div>
+                      </div>
+                    </article>
+                    <article class="enemy-card" id="enemy-gunner-rat" data-search-item data-search="gunner rat cyber mob ranged cyborg rat">
+                      <div class="enemy-card-copy">
+                        <div class="enemy-card-top">
+                          <div><span class="card-kicker">Cyber Mob</span><h4>Gunner Rat</h4></div>
+                          <div class="enemy-badge-row"><span class="enemy-type-badge mob">Mob</span></div>
+                        </div>
+                        <p>Gunner Rats are ranged cyborg rats found throughout Cyber.</p>
+                        <div class="attack-grid"><div><span>Ranged</span><strong>Gun attacks</strong><p>Break line of sight or close the distance.</p></div></div>
+                      </div>
+                    </article>
+                    <article class="enemy-card" id="enemy-swordman-rat" data-search-item data-search="swordman rat cyber mob melee cyborg rat lunge">
+                      <div class="enemy-card-copy">
+                        <div class="enemy-card-top">
+                          <div><span class="card-kicker">Cyber Mob</span><h4>Swordman Rat</h4></div>
+                          <div class="enemy-badge-row"><span class="enemy-type-badge mob">Mob</span></div>
+                        </div>
+                        <p>Swordman Rats are melee cyborg rats found throughout Cyber.</p>
+                        <div class="attack-grid"><div><span>Melee</span><strong>Sword attacks and lunges</strong><p>They can lunge at you, so keep your distance until you are ready.</p></div></div>
                       </div>
                     </article>
                   </div>
