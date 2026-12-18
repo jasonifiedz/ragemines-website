@@ -3,13 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>document.documentElement.className += ' fonts-loading';</script>
-  <style>
-    html.fonts-loading body { opacity: 0; }
-    html.fonts-loaded body { opacity: 1; transition: opacity 0.2s ease-in; }
-  </style>
-  <meta name="description" content="The official RageMines Wiki shell for worlds, systems, events, features, and progression.">
-  <meta name="theme-color" content="#0b0708">
+  <meta name="description" content="The official RageMines guide to worlds, systems, events, features, and progression.">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="RageMines Wiki">
   <meta property="og:description" content="The official guide to RageMines worlds, systems, events, features, and progression.">
   <meta property="og:type" content="website">
@@ -17,11 +12,11 @@
   <link rel="icon" href="assets/images/ragemines-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fredoka+One:400&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Jost:400,500,600,700,800,400i,500i,600i,700i,800i&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
   <link rel="stylesheet" href="assets/socicon/css/styles.css">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="site-header.css?v=nav-fix-3">
+  <link rel="stylesheet" href="styles.css?v=light-3">
+  <link rel="stylesheet" href="site-header.css?v=light-2">
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body class="wiki-page">
   <a class="skip-link" href="#wiki-content">Skip to wiki content</a>
@@ -280,6 +275,15 @@
               <svg aria-hidden="true"><use href="#icon-close"></use></svg>
             </button>
           </div>
+          <nav class="wiki-site-links" aria-label="Site links">
+            <p>RageMines</p>
+            <a href="index.html">Home</a>
+            <a href="economy.html">Economy</a>
+            <a href="trades.html">Trades</a>
+            <a href="materials.html">Materials</a>
+            <a href="https://store.ragemines.com">Store ↗</a>
+            <a href="https://discord.gg/AZh5Y2TGWc">Discord ↗</a>
+          </nav>
           <nav aria-label="Wiki sections">
             <p>Reference</p>
             <a class="is-active" href="#faq"><span class="nav-mark"></span>FAQ</a>
@@ -291,7 +295,7 @@
               <summary>
                 <span class="nav-mark"></span>
                 <span>Main Worlds</span>
-                <span class="nav-count">10</span>
+                <span class="nav-count">11</span>
                 <svg class="sidebar-nav-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
               </summary>
               <div class="sidebar-subnav">
@@ -303,7 +307,7 @@
             <a href="#event-worlds"><span class="nav-mark"></span>Limited-Time Events <span class="nav-count">2</span></a>
             <p>Server systems</p>
             <a href="#events"><span class="nav-mark"></span>Events <span class="nav-count">4</span></a>
-            <a href="#bosses-mobs"><span class="nav-mark"></span>Bosses &amp; Mobs <span class="nav-count">20</span></a>
+            <a href="#bosses-mobs"><span class="nav-mark"></span>Bosses &amp; Mobs <span class="nav-count">24</span></a>
             <a href="#beacons"><span class="nav-mark"></span>Beacons <span class="nav-count">14</span></a>
             <a href="#staffs-rare-drops"><span class="nav-mark"></span>Staffs &amp; Rare Drops <span class="nav-count">14</span></a>
             <a href="#dungeons"><span class="nav-mark"></span>Dungeons</a>
@@ -329,7 +333,7 @@
             <div>
               <span class="section-kicker">Quick answers</span>
               <h2>Frequently Asked Questions</h2>
-              <p>A clean home for the questions players ask most often.</p>
+              <p>Find your first mine, learn the commands and plan your next upgrade.</p>
             </div>
           </div>
           <div class="faq-list">
@@ -626,9 +630,9 @@
               <div>
                 <span class="card-kicker">Continue learning</span>
                 <h3>Progression Guide</h3>
-                <p>A complete world-by-world progression guide will be documented here.</p>
+                <p>Explore the worlds in order and check the gear materials and trades for each stop.</p>
               </div>
-              <span class="coming-link">Content coming soon <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+              <a class="coming-link" href="#main-worlds">Browse worlds <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
             </article>
           </div>
         </section>
@@ -1093,170 +1097,166 @@
           </div>
 
           <div class="world-grid">
-            <!-- Future editors: replace placeholder text inside each named slot with official world information. -->
-            <article class="world-card overworld-directory-card" data-theme="overworld" data-search-item data-search="overworld main world p0 reinforced golem beginner spawn npc fishing materials guide">
+            <article class="world-card overworld-directory-card" data-theme="overworld" data-search-item data-search="overworld main world resources Oak Wood Loam Soil Peat Dirt Ryegrass Lemongrass Oak Leaves Silvergrass Poppy">
               <div class="world-visual has-image">
                 <img src="assets/images/overworld/overworld-portal-map.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Overworld</h3><span class="badge badge-available">Full Guide</span></div>
-                <p class="world-description">The beginning of every RageMines adventure and the central hub before Prestige 2.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>World Tier</span><small>P0</small></div>
-                  <div class="content-slot"><span>Boss</span><small>Reinforced Golem</small></div>
-                  <div class="content-slot"><span>Difficulty</span><small>Beginner</small></div>
-                  <div class="content-slot"><span>Requirement</span><small>None</small></div>
-                  <div class="content-slot"><span>Spawn NPCs</span><small>7 documented</small></div>
-                  <div class="content-slot screenshot-slot"><span>Guide</span><small>Explore the full page</small></div>
+                <p class="world-description">Start at P0 with no requirements. Meet the seven spawn NPCs and face the Reinforced Golem.</p>
+                <a class="world-boss" href="#overworld">Overworld guide →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=overworld">Materials →</a>
+                  <a href="trades.html?world=Overworld">Trades →</a>
                 </div>
-                <a class="world-guide-link" href="#overworld">Open the Overworld guide <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
               </div>
             </article>
 
-            <article class="world-card" id="cave-world" data-theme="cave" data-search-item data-search="cave main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" id="cave-world" data-theme="cave" data-search-item data-search="cave main world resources Stone Moss Coal Iron Dripstone Gold Emerald Diamond Amethyst Warden Heart">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/cave.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Cave</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Stone, Moss, Coal and 7 more materials.</p>
+                <a class="world-boss" href="#boss-world-cave">Boss · Mega Warden →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=cave">Materials →</a>
+                  <a href="trades.html?world=Cave">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="sakura" data-search-item data-search="sakura main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="sakura" data-search-item data-search="sakura main world resources Cherry Wood Rose Stone Cherry Leaves Bloom Clay Cherry Sand Spirit Clay Pink Petal Kunai Bamboo Lovers Tear">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/sakura.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Sakura</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Cherry Wood, Rose Stone, Cherry Leaves and 7 more materials.</p>
+                <a class="world-boss" href="#boss-world-sakura">Boss · The Lovers →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=sakura">Materials →</a>
+                  <a href="trades.html?world=Sakura">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="ice" data-search-item data-search="iceworld ice main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="ice" data-search-item data-search="iceworld main world resources Snow Snowpack Ice Wool Icestone Cryoblood Blue Ice Glacierstone Frostgene Frost Powder Icefur Icedrake Egg">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/iceworld.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Iceworld</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Snow, Snowpack, Ice Wool and 8 more materials.</p>
+                <a class="world-boss" href="#boss-world-iceworld">Boss · Icedrake →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=iceworld">Materials →</a>
+                  <a href="trades.html?world=Iceworld">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="inferno" data-search-item data-search="inferno fire main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="inferno" data-search-item data-search="inferno main world resources Crimson Stem Magma Firewart Ashrock Infernal Quartz Ancient Debris Hellplate Bloodplate Fire Powder Fire Core">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/inferno.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Inferno</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Crimson Stem, Magma, Firewart and 7 more materials.</p>
+                <a class="world-boss" href="#boss-world-inferno">Boss · Flamental →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=inferno">Materials →</a>
+                  <a href="trades.html?world=Inferno">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="aether" data-search-item data-search="aether sky cloud main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="aether" data-search-item data-search="aether main world resources Aether Wood Celestone Luminium Mycelium Aether Tile Aurum Solar Fiber Solaris Luminium Core Aether Residue">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/aether.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Aether</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Aether Wood, Celestone, Luminium and 7 more materials.</p>
+                <a class="world-boss" href="#boss-world-aether">Boss · Herald of Light →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=aether">Materials →</a>
+                  <a href="trades.html?world=Aether">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="oblivion" data-search-item data-search="oblivion void purple main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="oblivion" data-search-item data-search="oblivion main world resources Faded Dusk Void Blackstone Obsidian Crying Obsidian Purpur Dark Matter Void Sensor Abyss Core">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/oblivion.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Oblivion</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Faded, Dusk, Void and 7 more materials.</p>
+                <a class="world-boss" href="#boss-world-oblivion">Boss · Abyssal Knight →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=oblivion">Materials →</a>
+                  <a href="trades.html?world=Oblivion">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="ocean" data-search-item data-search="ocean water main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="ocean" data-search-item data-search="ocean main world resources Tidewood Azure Seastone Deepstone Aqualith Ocean Token Lobster Ocean Key Token (Tidewood path) Token (Azure path) Token (Seastone path) Token (Deepstone path) Token (Aqualith path)">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/ocean.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Ocean</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Tidewood, Azure, Seastone and 10 more materials.</p>
+                <a class="world-boss" href="#boss-world-ocean">Boss · Neptune →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=ocean">Materials →</a>
+                  <a href="trades.html?world=Ocean">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="desert" data-search-item data-search="desert sand main world available mobs bosses resources requirements tips screenshots">
+            <article class="world-card" data-theme="desert" data-search-item data-search="desert main world resources Sandstone Straw Amber Desert Rust Desert Relic Desert Flareon Leg. Artifact – Rust Leg. Artifact – Relic Leg. Artifact – Flareon Leg. Artifact – Total Worm Teeth Sting Golem Essence Dog Core">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/desert.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Desert</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Sandstone, Straw, Amber and 11 more materials.</p>
+                <a class="world-boss" href="#boss-world-desert">Boss · A Dog →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=desert">Materials →</a>
+                  <a href="trades.html?world=Desert">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="space" data-search-item data-search="space stars main world available mobs bosses apocalypse resources requirements tips screenshots">
+            <article class="world-card" data-theme="space" data-search-item data-search="space main world resources Space Mud Meteorite Starwood Frostnova Astrorock Starforged Eclipse Seagrass Duneshard Space Poppy (Infused Space Mud) Space Warden Heart (Infused Meteorite) Space Lovers Tear (Infused Starwood) Space Icedrake (Infused Frostnova) Space Fire Core (Infused Astrorock) Space Abyss Core (Infused Eclipse) Space Core">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/space.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Space</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Apocalypse</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Space Mud, Meteorite, Starwood and 13 more materials.</p>
+                <a class="world-boss" href="#boss-world-space">Boss · Apocalypse →</a>
+                <div class="world-tools">
+                  <a href="materials.html?biome=space">Materials →</a>
+                  <a href="trades.html?world=Space">Trades →</a>
                 </div>
               </div>
             </article>
 
-            <article class="world-card" data-theme="cyber" data-search-item data-search="cyber robots main world available mobs bosses megabot gunner rat swordman rat resources requirements tips screenshots">
+            <article class="world-card" data-theme="cyber" data-search-item data-search="cyber main world resources Panel Biocore Cyan Tile Rustplate Scanner Copper Rat Gold Rare rat gold Arcane Cog">
               <div class="world-visual"></div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Cyber</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Gunner Rat, Swordman Rat</small></div><div class="content-slot"><span>Bosses</span><small>Megabot</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Panel, Biocore, Cyan Tile and 6 more materials.</p>
+                <a class="world-boss" href="#boss-world-cyber">Boss · Megabot →</a>
+                <p class="world-description">Mobs · Gunner Rat, Swordman Rat</p>
+                <div class="world-tools">
+                  <a href="materials.html?biome=cyber">Materials →</a>
+                  <a href="trades.html?world=Cyber">Trades →</a>
                 </div>
               </div>
             </article>
@@ -1763,17 +1763,16 @@
             <span class="section-count">1 world</span>
           </div>
           <div class="world-grid">
-            <article class="world-card" data-theme="magic" data-search-item data-search="magic side world available mobs bosses resources requirements tips screenshots">
+            <article id="magic" class="world-card" data-theme="magic" data-search-item data-search="magic side world resources Melon Pink Melon Brown Mushroom Red Mushroom Magic Dirt Magic Wart Magic Leaves">
               <div class="world-visual has-image">
                 <img src="assets/images/worlds/magic.jpg" alt="" loading="lazy">
               </div>
               <div class="world-card-body">
                 <div class="world-title-row"><h3>Magic</h3><span class="badge badge-available">Available</span></div>
-                <p class="world-description">World overview and progression details will be documented here.</p>
-                <div class="placeholder-grid">
-                  <div class="content-slot"><span>Mobs</span><small>Content coming soon</small></div><div class="content-slot"><span>Bosses</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Resources</span><small>Content coming soon</small></div><div class="content-slot"><span>Requirements</span><small>Content coming soon</small></div>
-                  <div class="content-slot"><span>Tips</span><small>Content coming soon</small></div><div class="content-slot screenshot-slot"><span>Screenshots</span><small>Media coming soon</small></div>
+                <p class="world-description">Melon, Pink Melon, Brown Mushroom and 4 more materials.</p>
+
+                <div class="world-tools">
+                  <a href="materials.html?biome=magicworld">Materials →</a>
                 </div>
               </div>
             </article>
@@ -1790,7 +1789,6 @@
             <span class="section-count archived">Archive · 2</span>
           </div>
           <div class="event-grid">
-            <!-- Future editors: insert official event rewards, lore, activities, and screenshots below. -->
             <article class="event-card" data-search-item data-search="valentine limited time event archived no longer available rewards screenshots lore activities oldest">
               <div class="event-visual">
                 <img src="assets/images/worlds/valentine.jpg" alt="" loading="lazy">
@@ -1800,13 +1798,6 @@
               </div>
               <h3>Valentine</h3>
               <span class="unavailable-status"><span></span>No longer available</span>
-              <p>Archived event information will be documented here.</p>
-              <div class="event-slots">
-                <div><span>Event rewards</span><small>Content coming soon</small></div>
-                <div><span>Screenshots</span><small>Media coming soon</small></div>
-                <div><span>Lore</span><small>Content coming soon</small></div>
-                <div><span>Activities</span><small>Content coming soon</small></div>
-              </div>
               <span class="archive-label">Past event · Oldest</span>
             </article>
 
@@ -1819,13 +1810,6 @@
               </div>
               <h3>Easter</h3>
               <span class="unavailable-status"><span></span>No longer available</span>
-              <p>Archived event information will be documented here.</p>
-              <div class="event-slots">
-                <div><span>Event rewards</span><small>Content coming soon</small></div>
-                <div><span>Screenshots</span><small>Media coming soon</small></div>
-                <div><span>Lore</span><small>Content coming soon</small></div>
-                <div><span>Activities</span><small>Content coming soon</small></div>
-              </div>
               <span class="archive-label">Past event · Newest</span>
             </article>
           </div>
@@ -2825,7 +2809,7 @@
 
                   <section class="beacon-location-card" id="beacon-space-location" data-search-item data-search="space beacon coordinates 1253 232 -1577 respawn 55-65 minutes trade value 15">
                     <figure class="beacon-screenshot-placeholder">
-                      <strong>Space</strong><small>Screenshot coming soon</small>
+                      <strong>Space</strong><small>No screenshot available</small>
                     </figure>
                     <div class="beacon-location-copy">
                       <div class="beacon-card-heading"><div><span class="card-kicker">World Beacon</span><h4>Space</h4></div></div>
@@ -2836,7 +2820,7 @@
 
                   <section class="beacon-location-card" id="beacon-cyber-location" data-search-item data-search="cyber beacon coordinates 3092 144 1774 respawn 55-65 minutes trade value 15">
                     <figure class="beacon-screenshot-placeholder">
-                      <strong>Cyber</strong><small>Screenshot coming soon</small>
+                      <strong>Cyber</strong><small>No screenshot available</small>
                     </figure>
                     <div class="beacon-location-copy">
                       <div class="beacon-card-heading"><div><span class="card-kicker">World Beacon</span><h4>Cyber</h4></div></div>
@@ -4569,7 +4553,7 @@
                   <img src="assets/images/reforge/cooldown-reduction-stone.png" alt="Example Uncommon Cooldown Reduction Stone applicable to a Staff" loading="lazy">
                   <figcaption>Example Cooldown Reduction Stone · Rolls vary</figcaption>
                 </figure>
-                <a class="stone-page-link" href="#magic">Visit the Magic page <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+                <a class="stone-page-link" href="#magic">View Magic World <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
               </section>
             </div>
           </article>
@@ -4645,23 +4629,6 @@
   </footer>
 
   <div class="toast" id="copy-toast" role="status" aria-live="polite">Server address copied</div>
-  <script src="script.js"></script>
-  <script>
-    (function () {
-      var html = document.documentElement;
-      function reveal() {
-        html.classList.remove('fonts-loading');
-        html.classList.add('fonts-loaded');
-      }
-      if (document.fonts && document.fonts.ready) {
-        Promise.race([
-          document.fonts.ready,
-          new Promise(function (resolve) { setTimeout(resolve, 2000); })
-        ]).then(reveal);
-      } else {
-        reveal();
-      }
-    })();
-  </script>
+  <script src="script.js?v=links-2"></script>
 </body>
 </html>

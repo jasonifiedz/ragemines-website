@@ -3,11 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-  <script>document.documentElement.className += ' fonts-loading';</script>
-  <style>
-    html.fonts-loading body { opacity: 0; }
-    html.fonts-loaded body { opacity: 1; transition: opacity 0.2s ease-in; }
-  </style>
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -15,27 +10,10 @@
   <title>Trades - RageMines</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/web/assets/mobirise-icons2/mobirise2.css">
-  <link rel="stylesheet" href="assets/web/assets/mobirise-icons/mobirise-icons.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-grid.min.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-reboot.min.css">
-  <link rel="stylesheet" href="assets/dropdown/css/style.css">
   <link rel="stylesheet" href="assets/socicon/css/styles.css">
-  <link rel="stylesheet" href="assets/theme/css/style.css">
-  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fredoka+One:400&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Jost:400,500,600,700,800,400i,500i,600i,700i,800i&display=swap">
-  <link rel="stylesheet" href="site-header.css?v=nav-fix-3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+  <link rel="stylesheet" href="site-header.css?v=light-2">
   <style>
-    :root {
-      --rage-red: #c0392b;
-      --rage-dark-red: #922b21;
-      --rage-crimson: #e74c3c;
-      --rage-dark: #1a0a0a;
-      --rage-darker: #0d0505;
-      --rage-glow: #ff4444;
-    }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -47,14 +25,14 @@
       background-color: transparent !important;
     }
     body {
-      color: #ccc;
-      font-family: 'Jost', sans-serif;
+      color: var(--copy);
+      font-family: var(--ui-font);
       min-height: 100vh;
     }
 
     /* Navbar */
     .navbar {
-      background: linear-gradient(180deg, rgba(26,10,10,0.95) 0%, rgba(26,10,10,0.85) 100%) !important;
+      background: var(--paper) !important;
       border-bottom: 2px solid var(--rage-red);
       backdrop-filter: blur(10px);
     }
@@ -63,24 +41,13 @@
       font-weight: bold !important;
     }
     .navbar .nav-link {
-      color: #ccc !important;
+      color: var(--copy) !important;
       transition: color 0.3s ease;
     }
     .navbar .nav-link:hover {
       color: var(--rage-crimson) !important;
     }
-    .btn-primary, .btn-primary:active {
-      background-color: var(--rage-red) !important;
-      border-color: var(--rage-red) !important;
-      color: #fff !important;
-      box-shadow: 0 0 20px rgba(192, 57, 43, 0.4);
-      transition: all 0.3s ease;
-    }
-    .btn-primary:hover, .btn-primary:focus {
-      background-color: var(--rage-crimson) !important;
-      border-color: var(--rage-crimson) !important;
-      box-shadow: 0 0 30px rgba(231, 76, 60, 0.6);
-    }
+
     section {
       background-color: transparent;
     }
@@ -91,13 +58,13 @@
       padding: 40px 20px 20px;
     }
     .page-header h1 {
-      font-family: 'Fredoka One', sans-serif;
+      font-family: var(--title-font);
       font-size: 2.5rem;
-      color: #fff;
-      text-shadow: 0 0 30px rgba(192,57,43,0.3);
+      color: var(--ink);
+      text-shadow: none;
     }
     .page-header h1 span { color: var(--rage-crimson); }
-    .page-header p { color: #888; margin-top: 8px; }
+    .page-header p { color: var(--secondary); margin-top: 8px; }
 
     /* Filters */
     .filters {
@@ -112,22 +79,22 @@
     .filter-input {
       flex: 1;
       min-width: 200px;
-      background: rgba(40,15,15,0.8);
-      border: 1px solid rgba(192,57,43,0.3);
-      color: #eee;
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      color: var(--ink);
       padding: 10px 16px;
       border-radius: 8px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.95rem;
       outline: none;
       transition: border-color 0.2s;
     }
     .filter-input:focus {
       border-color: var(--rage-crimson);
-      box-shadow: 0 0 10px rgba(231,76,60,0.2);
+      box-shadow: none;
     }
     .trade-count {
-      color: #666;
+      color: var(--secondary);
       font-size: 0.85rem;
       padding: 0 20px;
       max-width: 1200px;
@@ -145,18 +112,18 @@
       width: 100%;
       border-collapse: separate;
       border-spacing: 0;
-      background: rgba(26,10,10,0.6);
-      border: 1px solid rgba(192,57,43,0.2);
+      background: var(--paper);
+      border: 1px solid var(--rule);
       border-radius: 12px;
       overflow: hidden;
     }
     thead th {
-      background: rgba(192,57,43,0.15);
-      color: #fff;
+      background: rgba(165, 64, 32, 0.072);
+      color: var(--ink);
       font-weight: 600;
       padding: 14px 16px;
       text-align: left;
-      border-bottom: 2px solid rgba(192,57,43,0.3);
+      border-bottom: 2px solid var(--rule);
       font-size: 0.9rem;
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -166,7 +133,7 @@
       transition: background 0.2s;
     }
     thead th:hover {
-      background: rgba(192,57,43,0.25);
+      background: rgba(165, 64, 32, 0.12);
     }
     thead th .sort-arrow {
       margin-left: 6px;
@@ -178,10 +145,10 @@
       transition: background 0.15s;
     }
     tbody tr:hover {
-      background: rgba(192,57,43,0.08);
+      background: rgba(165, 64, 32, 0.038);
     }
     tbody tr:not(:last-child) td {
-      border-bottom: 1px solid rgba(255,255,255,0.04);
+      border-bottom: 1px solid rgba(23, 23, 25, 0.04);
     }
     td {
       padding: 12px 16px;
@@ -189,15 +156,15 @@
       vertical-align: middle;
     }
     .item-name {
-      color: #fff;
+      color: var(--ink);
       font-weight: 500;
     }
     .item-count {
-      color: #888;
+      color: var(--secondary);
       font-size: 0.8rem;
     }
     .cost-separator {
-      color: #555;
+      color: var(--secondary);
       margin: 4px 0;
       font-size: 0.75rem;
     }
@@ -210,7 +177,7 @@
     .no-results {
       text-align: center;
       padding: 60px 20px;
-      color: #555;
+      color: var(--secondary);
       font-size: 1.1rem;
     }
 
@@ -221,12 +188,12 @@
     ::-webkit-scrollbar-thumb:hover { background: var(--rage-crimson); }
 
     .filter-select {
-      background: rgba(40,15,15,0.8);
-      border: 1px solid rgba(192,57,43,0.3);
-      color: #eee;
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      color: var(--ink);
       padding: 10px 16px;
       border-radius: 8px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.95rem;
       outline: none;
       transition: border-color 0.2s;
@@ -235,11 +202,11 @@
     }
     .filter-select:focus {
       border-color: var(--rage-crimson);
-      box-shadow: 0 0 10px rgba(231,76,60,0.2);
+      box-shadow: none;
     }
     .filter-select option {
-      background: #1a0a0a;
-      color: #eee;
+      background: var(--paper);
+      color: var(--ink);
     }
     .world-badge {
       display: inline-block;
@@ -250,20 +217,55 @@
       letter-spacing: 0.3px;
       white-space: nowrap;
     }
-    .world-overworld { background: rgba(76,175,80,0.2); color: #66bb6a; }
-    .world-cave { background: rgba(158,158,158,0.2); color: #bdbdbd; }
-    .world-sakura { background: rgba(233,30,99,0.2); color: #f48fb1; }
-    .world-iceworld { background: rgba(33,150,243,0.2); color: #64b5f6; }
-    .world-inferno { background: rgba(255,87,34,0.2); color: #ff8a65; }
-    .world-aether { background: rgba(255,235,59,0.2); color: #fff176; }
-    .world-oblivion { background: rgba(156,39,176,0.2); color: #ce93d8; }
-    .world-ocean { background: rgba(0,188,212,0.2); color: #4dd0e1; }
-    .world-easter { background: rgba(255,183,77,0.2); color: #ffcc80; }
-    .world-desert { background: rgba(232,160,60,0.2); color: #e8a03c; }
-    .world-space { background: rgba(124,127,240,0.2); color: #a5a8f5; }
-    .world-cyber { background: rgba(0,194,209,0.2); color: #4dd9e6; }
-    .world-general { background: rgba(255,255,255,0.1); color: #999; }
+    .world-overworld { background: rgba(76,175,80,0.2); color: var(--success); }
+    .world-cave { background: rgba(158,158,158,0.2); color: var(--copy); }
+    .world-sakura { background: rgba(233,30,99,0.2); color: #912556; }
+    .world-iceworld { background: rgba(33,150,243,0.2); color: var(--blue); }
+    .world-inferno { background: rgba(255,87,34,0.2); color: var(--accent); }
+    .world-aether { background: rgba(255,235,59,0.2); color: var(--gold); }
+    .world-oblivion { background: rgba(156,39,176,0.2); color: var(--violet); }
+    .world-ocean { background: rgba(0,188,212,0.2); color: var(--teal); }
+    .world-easter { background: rgba(255,183,77,0.2); color: var(--gold); }
+    .world-desert { background: rgba(232,160,60,0.2); color: var(--gold); }
+    .world-space { background: rgba(124,127,240,0.2); color: var(--blue); }
+    .world-cyber { background: rgba(0,194,209,0.2); color: var(--teal); }
+    .world-general { background: rgba(23, 23, 25, 0.1); color: var(--secondary); }
 
+    body { line-height: 1.5; }
+    button, select, input { font: inherit; color: inherit; }
+    button { background: transparent; border: none; cursor: pointer; }
+    .trade-count { scroll-margin-top: calc(var(--header-height) + 16px); }
+    .trade-count:focus { outline: none; }
+    thead th { padding: 0; background: var(--panel); }
+    thead th button {
+      text-align: left; width: 100%; padding: 14px 16px;
+      font-size: 13px; font-weight: 700; letter-spacing: .04em;
+    }
+    thead th button:focus-visible { outline-offset: -3px; }
+    .shop { display: block; margin-top: 4px; color: var(--copy); font-size: 13px; }
+    .pager { display: flex; gap: 10px; justify-content: center; margin: 24px auto 0; }
+    .pager[hidden] { display: none; }
+    .pager button, .pager select, #resetFilters {
+      background: white; border: 1px solid var(--rule); border-radius: 8px;
+      padding: 0 14px; min-height: 44px; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .pager button:not(:disabled):hover, #resetFilters:hover { background: var(--panel); }
+    .pager button:disabled { color: var(--secondary); cursor: default; }
+    #nextPage:not(:disabled) { background: var(--ink); color: white; }
+    #resetFilters { color: var(--accent); }
+    @media (max-width: 640px) {
+      .table-container { padding-inline: 12px; }
+      table { table-layout: fixed; }
+      th.arrow-cell, td.arrow-cell { width: 18px; padding: 0; font-size: 13px; }
+      thead th button { padding: 14px 5px; font-size: 12px; }
+      thead th .sort-arrow { margin-left: 1px; }
+      tbody td { overflow-wrap: anywhere; padding: 12px 5px; }
+      .world-badge { white-space: normal; padding: 2px 4px; letter-spacing: 0; font-size: 11px; }
+      .shop { font-size: 12px; }
+      .pager { gap: 5px; }
+      .pager button, .pager select { padding: 0 6px; font-size: 13px; }
+      .filters .filter-input, .filters .filter-select { font-size: 16px; }
+    }
     /* Mobile */
     @media (max-width: 768px) {
       .navbar { padding: 10px 16px; }
@@ -271,9 +273,11 @@
       .page-header h1 { font-size: 1.8rem; }
       .filters { flex-direction: column; }
       .filter-input, .filter-select { width: 100%; }
-      td, th { padding: 8px 10px; font-size: 0.8rem; }
+      td { padding: 8px 10px; font-size: 0.8rem; }
     }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
 
@@ -311,12 +315,12 @@
 
 <div class="page-header">
   <h1>Shopkeeper <span>Trades</span></h1>
-  <p>Browse all trades available from shopkeepers on the server.</p>
+  <p>Find what to bring, what you’ll get and which shopkeeper to visit.</p>
 </div>
 
 <div class="filters">
-  <input type="text" class="filter-input" id="searchInput" placeholder="Search items...">
-  <select class="filter-select" id="worldFilter">
+  <input type="search" aria-label="Search items or shopkeepers" class="filter-input" id="searchInput" placeholder="Search items or shopkeepers…">
+  <select class="filter-select" id="worldFilter" aria-label="Filter by world">
     <option value="">All Worlds</option>
     <option value="Overworld">Overworld</option>
     <option value="Cave">Cave</option>
@@ -333,22 +337,27 @@
     <option value="General">General</option>
   </select>
 </div>
-<div class="trade-count" id="tradeCount"></div>
+<div class="trade-count" id="tradeCount" role="status" tabindex="-1"></div>
 
 <div class="table-container">
   <table>
     <thead>
       <tr>
-        <th data-sort="cost">Cost <span class="sort-arrow">&#9650;</span></th>
+        <th scope="col" data-sort="cost"><button>Cost <span aria-hidden="true" class="sort-arrow">↕</span></button></th>
         <th class="arrow-cell"></th>
-        <th data-sort="result">Result <span class="sort-arrow">&#9650;</span></th>
-        <th data-sort="world">World <span class="sort-arrow">&#9650;</span></th>
+        <th scope="col" data-sort="result"><button>Result <span aria-hidden="true" class="sort-arrow">↕</span></button></th>
+        <th scope="col" data-sort="world"><button>World <span aria-hidden="true" class="sort-arrow">↕</span></button></th>
       </tr>
     </thead>
     <tbody id="tradesBody">
     </tbody>
   </table>
-  <div class="no-results" id="noResults" style="display:none;">No trades found matching your filters.</div>
+  <div class="no-results" id="noResults" style="display:none;">No trades match these filters. <button id="resetFilters">Clear filters</button></div>
+  <nav class="pager" aria-label="Trade pages">
+    <button id="prevPage">← Previous</button>
+    <select id="pageSelect" aria-label="Go to trade page"></select>
+    <button id="nextPage">Next →</button>
+  </nav>
 </div>
 
 <footer class="site-footer">
@@ -421,7 +430,7 @@
   }
 
   function getFilteredTrades() {
-    var query = searchInput.value;
+    var query = searchInput.value.trim();
     var world = worldFilter.value;
 
     var filtered = trades.filter(function(t) {
@@ -442,85 +451,81 @@
     return filtered;
   }
 
-  function render() {
-    var filtered = getFilteredTrades();
-    tradeCount.textContent = 'Showing ' + filtered.length + ' of ' + trades.length + ' trades';
+  const pager = document.querySelector('.pager');
+  const pageSelect = document.getElementById('pageSelect');
+  const previous = document.getElementById('prevPage');
+  const next = document.getElementById('nextPage');
+  const pageSize = 25;
+  const columns = document.querySelectorAll('thead th[data-sort]');
+  let matches = [];
+  let page = 0;
 
-    if (filtered.length === 0) {
-      tbody.innerHTML = '';
-      noResults.style.display = 'block';
-      return;
-    }
-    noResults.style.display = 'none';
-
-    // Render in chunks for performance
-    var html = '';
-    var limit = Math.min(filtered.length, 500);
-    for (var i = 0; i < limit; i++) {
-      var t = filtered[i];
-      html += '<tr>'
-        + '<td>' + renderCost(t) + '</td>'
-        + '<td class="arrow-cell">&#10132;</td>'
+  function showPage(index, moveFocus = true) {
+    page = Math.max(0, Math.min(index, Math.ceil(matches.length / pageSize) - 1));
+    const start = page * pageSize;
+    const rows = matches.slice(start, start + pageSize);
+    pageSelect.value = String(page);
+    previous.disabled = page === 0;
+    next.disabled = start + pageSize >= matches.length;
+    noResults.style.display = rows.length ? 'none' : 'block';
+    tradeCount.textContent = rows.length
+      ? (start + 1).toLocaleString() + '–' + (start + rows.length).toLocaleString() + ' of ' + matches.length.toLocaleString() + ' trades'
+      : '0 trades';
+    tbody.innerHTML = rows.map(t => {
+      const shop = !t.shop || t.shop === t.world || t.shop === 'Unknown' ? '' : '<span class="shop">' + escHtml(t.shop) + '</span>';
+      return '<tr><td>' + renderCost(t) + '</td>'
+        + '<td class="arrow-cell" aria-hidden="true">→</td>'
         + '<td>' + renderItem(t.result) + '</td>'
-        + '<td>' + renderWorldBadge(t.world) + '</td>'
-        + '</tr>';
+        + '<td>' + renderWorldBadge(t.world) + shop + '</td></tr>';
+    }).join('');
+    if (moveFocus) {
+      tradeCount.focus({preventScroll: true});
+      tradeCount.scrollIntoView({block: 'start'});
     }
-    if (filtered.length > 500) {
-      html += '<tr><td colspan="4" style="text-align:center;color:#666;padding:20px;">Showing first 500 of ' + filtered.length + ' results. Use filters to narrow down.</td></tr>';
-    }
-    tbody.innerHTML = html;
   }
 
-  // Event listeners
-  var debounceTimer;
-  searchInput.addEventListener('input', function() {
-    clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(render, 200);
-  });
-  worldFilter.addEventListener('change', render);
-
-  // Sorting
-  document.querySelectorAll('thead th[data-sort]').forEach(function(th) {
-    th.addEventListener('click', function() {
-      var col = th.getAttribute('data-sort');
-      if (sortCol === col) {
-        sortAsc = !sortAsc;
-      } else {
-        sortCol = col;
-        sortAsc = true;
-      }
-      // Update sort arrows
-      document.querySelectorAll('thead th').forEach(function(h) { h.classList.remove('sorted'); });
-      th.classList.add('sorted');
-      th.querySelector('.sort-arrow').innerHTML = sortAsc ? '&#9650;' : '&#9660;';
-      render();
+  function render() {
+    const url = new URL(location.href);
+    if (worldFilter.value) url.searchParams.set('world', worldFilter.value);
+    else url.searchParams.delete('world');
+    if (location.protocol.startsWith('http') && url.href !== location.href) history.replaceState(null, '', url);
+    matches = getFilteredTrades();
+    const pages = Math.ceil(matches.length / pageSize);
+    pager.hidden = pages < 2;
+    pageSelect.replaceChildren();
+    for (let i = 0; i < pages; i++) {
+      pageSelect.add(new Option('Page ' + (i + 1) + ' of ' + pages, i));
+    }
+    columns.forEach(th => {
+      const active = th.dataset.sort === sortCol;
+      th.classList.toggle('sorted', active);
+      th.setAttribute('aria-sort', active ? (sortAsc ? 'ascending' : 'descending') : 'none');
+      th.querySelector('.sort-arrow').textContent = active ? (sortAsc ? '↑' : '↓') : '↕';
     });
-  });
+    showPage(0, false);
+  }
 
-  // Initial render
+  previous.onclick = () => showPage(page - 1);
+  next.onclick = () => showPage(page + 1);
+  pageSelect.onchange = () => showPage(Number(pageSelect.value));
+  document.getElementById('resetFilters').onclick = () => {
+    searchInput.value = worldFilter.value = '';
+    render();
+    searchInput.focus();
+  };
+  searchInput.addEventListener('input', render);
+  const initialWorld = new URLSearchParams(location.search).get('world');
+  if (trades.some(t => t.world === initialWorld)) worldFilter.value = initialWorld;
+  worldFilter.addEventListener('change', render);
+  columns.forEach(th => {
+    th.querySelector('button').onclick = () => {
+      sortAsc = sortCol === th.dataset.sort ? !sortAsc : true;
+      sortCol = th.dataset.sort;
+      render();
+    };
+  });
   render();
 })();
-</script>
-
-<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/dropdown/js/navbar-dropdown.js"></script>
-<script src="assets/theme/js/script.js?v=nav-fix-2"></script>
-<script>
-  (function () {
-    var html = document.documentElement;
-    function reveal() {
-      html.classList.remove('fonts-loading');
-      html.classList.add('fonts-loaded');
-    }
-    if (document.fonts && document.fonts.ready) {
-      Promise.race([
-        document.fonts.ready,
-        new Promise(function (resolve) { setTimeout(resolve, 2000); })
-      ]).then(reveal);
-    } else {
-      reveal();
-    }
-  })();
 </script>
 </body>
 </html>

@@ -1,0 +1,58 @@
+/* Shared storefront palette and typography */
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --panel: #f8f8f9;
+  --ink: #171719;
+  --copy: #53535c;
+  --secondary: #62626c;
+  --rule: #e4e4e7;
+  --accent: #a54020;
+  --accent-hover: #833117;
+  --success: #17643b;
+  --gold: #805006;
+  --violet: #6838a0;
+  --blue: #16588b;
+  --teal: #07616a;
+  --ui-font: Lato, Arial, sans-serif;
+  --title-font: -apple-system, system-ui, Arial, sans-serif;
+  --rage-red: var(--ink);
+  --rage-dark-red: #aaaab1;
+  --rage-crimson: var(--accent);
+  --rage-glow: var(--accent-hover);
+  --rage-dark: var(--panel);
+  --rage-darker: var(--paper);
+}
+body, body .display-4, body .display-7, body button, body input, body select {
+  font-family: var(--ui-font);
+}
+body p, body p.mbr-text {
+  font-family: Arial, sans-serif;
+}
+body .mbr-section-title, body :is(h1,h2,h3,h4,h5,h6), body :is(h1,h2,h3,h4,h5,h6) strong {
+  font-family: var(--title-font);
+  font-weight: 750;
+  letter-spacing: -.035em;
+}
+body h1, body h1 strong { letter-spacing: -.055em; }
+body :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+body .btn-primary, body .submit-button {
+  background: var(--ink) !important;
+  color: white !important;
+  border-color: var(--ink) !important;
+  box-shadow: none !important;
+}
+body .btn-primary:is(:hover,:focus), body .submit-button:hover {
+  background: #35353c !important;
+}
+
+body .page-header h1 span { font: inherit; }
+body .page-header p { line-height: 1.5; }
+@media (prefers-reduced-motion: reduce) {
+  html, body, *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

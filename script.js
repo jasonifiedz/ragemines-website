@@ -16,7 +16,7 @@ const emptyClearButton = document.querySelector("#empty-clear");
 const menuToggle = document.querySelector(".menu-toggle");
 const sidebarClose = document.querySelector(".sidebar-close");
 const sidebarScrim = document.querySelector(".sidebar-scrim");
-const sidebarLinks = [...document.querySelectorAll(".wiki-sidebar nav a")];
+const sidebarLinks = [...document.querySelectorAll(".wiki-sidebar nav a[href^='#']")];
 const sidebarGroups = [...document.querySelectorAll(".sidebar-nav-group")];
 const copyToast = document.querySelector("#copy-toast");
 const commandCategorySet = new Set(commandCategories);
@@ -137,7 +137,11 @@ function isEffectivelyVisible(element) {
   return !element.hidden && !element.closest("[hidden]");
 }
 
+const sidebar = document.getElementById('wiki-sidebar');
+matchMedia('(max-width: 960px)').addEventListener('change', closeNavigation);
 function closeNavigation() {
+  if (!body.classList.contains('nav-open')) return;
+  menuToggle.focus({ preventScroll: true });
   body.classList.remove("nav-open");
   menuToggle.setAttribute("aria-expanded", "false");
   menuToggle.setAttribute("aria-label", "Open wiki navigation");
@@ -147,6 +151,7 @@ function openNavigation() {
   body.classList.add("nav-open");
   menuToggle.setAttribute("aria-expanded", "true");
   menuToggle.setAttribute("aria-label", "Close wiki navigation");
+  sidebarClose.focus({ preventScroll: true });
 }
 
 async function copyText(value) {
@@ -329,15 +334,28 @@ if (commandSearchInput) {
 document.addEventListener("keydown", (event) => {
   const isTyping = ["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName);
 
+  if (body.classList.contains('nav-open')) {
+    if (event.key === 'Escape') closeNavigation();
+    if (event.key === 'Tab') {
+      const links = sidebar.querySelectorAll('a[href], summary, button');
+      const last = links[links.length - 1];
+      if (event.shiftKey && document.activeElement === sidebarClose) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        sidebarClose.focus();
+      }
+    }
+    return;
+  }
   if (event.key === "/" && !isTyping) {
     event.preventDefault();
     searchInput.focus();
   }
 
   if (event.key === "Escape") {
-    if (body.classList.contains("nav-open")) {
-      closeNavigation();
-    } else if (commandSearchInput?.value) {
+    if (commandSearchInput?.value) {
       resetFilters();
     } else if (searchInput.value || activeCategory !== "all") {
       resetFilters();

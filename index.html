@@ -1,550 +1,27 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="RageMines - Minecraft BoxPVP">
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-  <script>document.documentElement.className += ' fonts-loading';</script>
-  <style>
-    html.fonts-loading body { opacity: 0; }
-    html.fonts-loaded body { opacity: 1; transition: opacity 0.2s ease-in; }
-  </style>
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="description" content="RageMines is the ultimate Minecraft BoxPVP server. Custom enchants, epic ranks, intense PVP combat. Join now!">
+  <meta name="description" content="Play Minecraft BoxPvP on Java or Bedrock with no resets. Explore the worlds, copy a server address and find your first mine.">
   <title>RageMines - Minecraft BoxPVP</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/web/assets/mobirise-icons2/mobirise2.css">
-  <link rel="stylesheet" href="assets/web/assets/mobirise-icons/mobirise-icons.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-grid.min.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-reboot.min.css">
-  <link rel="stylesheet" href="assets/parallax/jarallax.css">
-  <link rel="stylesheet" href="assets/animatecss/animate.css">
-  <link rel="stylesheet" href="assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
   <link rel="stylesheet" href="assets/socicon/css/styles.css">
-  <link rel="stylesheet" href="assets/theme/css/style.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fredoka+One:400&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Jost:400,500,600,700,800,400i,500i,600i,700i,800i&display=swap">
-  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
-  <link rel="stylesheet" href="site-header.css?v=nav-fix-3">
-  <style>
-    :root {
-      --rage-red: #c0392b;
-      --rage-dark-red: #922b21;
-      --rage-crimson: #e74c3c;
-      --rage-orange: #e67e22;
-      --rage-dark: #1a0a0a;
-      --rage-darker: #0d0505;
-      --rage-glow: #ff4444;
-    }
-
-    html, body {
-      background-color: var(--rage-darker);
-    }
-    html { scrollbar-gutter: stable; }
-    section {
-      background-color: transparent !important;
-    }
-
-    #features,
-    #gallery {
-      scroll-margin-top: calc(var(--site-header-height) + 24px);
-    }
-
-    /* Navbar */
-    .navbar {
-      background: linear-gradient(180deg, rgba(26,10,10,0.95) 0%, rgba(26,10,10,0.85) 100%) !important;
-      border-bottom: 2px solid var(--rage-red);
-      backdrop-filter: blur(10px);
-    }
-    .navbar .navbar-caption {
-      color: var(--rage-crimson) !important;
-      font-weight: bold !important;
-    }
-    .navbar .nav-link {
-      color: #ccc !important;
-      transition: color 0.3s ease;
-    }
-    .navbar .nav-link:hover {
-      color: var(--rage-crimson) !important;
-    }
-
-    /* Override primary button to red */
-    .btn-primary,
-    .btn-primary:active,
-    .btn-primary:focus,
-    .btn-primary:visited {
-      background-color: var(--rage-red) !important;
-      border-color: var(--rage-red) !important;
-      color: #fff !important;
-      text-decoration: none !important;
-      box-shadow: 0 0 20px rgba(192, 57, 43, 0.4);
-      transition: all 0.3s ease;
-    }
-    .btn-primary:hover, .btn-primary:focus {
-      background-color: var(--rage-crimson) !important;
-      border-color: var(--rage-crimson) !important;
-      box-shadow: 0 0 30px rgba(231, 76, 60, 0.6);
-      transform: translateY(-2px);
-    }
-    .btn-info-outline,
-    .btn-info-outline:active,
-    .btn-info-outline:focus,
-    .btn-info-outline:visited {
-      color: var(--rage-crimson) !important;
-      border-color: var(--rage-crimson) !important;
-      background: transparent !important;
-      text-decoration: none !important;
-      transition: all 0.3s ease;
-    }
-    .btn-info-outline:hover,
-    .btn-info-outline:focus:hover {
-      background-color: rgba(231, 76, 60, 0.15) !important;
-      border-color: var(--rage-glow) !important;
-      color: var(--rage-glow) !important;
-    }
-
-    /* Hero section */
-    .hero-section {
-      background: linear-gradient(135deg, var(--rage-darker) 0%, var(--rage-dark) 50%, #2c1010 100%);
-      position: relative;
-      overflow: hidden;
-    }
-    .hero-section::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: radial-gradient(ellipse at center, rgba(192,57,43,0.15) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .hero-section .image-wrapper img {
-      max-width: 400px;
-      filter: drop-shadow(0 0 40px rgba(231, 76, 60, 0.5));
-      animation: float 3s ease-in-out infinite;
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-15px); }
-    }
-    .hero-section .mbr-section-title {
-      text-shadow: 0 0 40px rgba(231, 76, 60, 0.5);
-    }
-
-    /* IP Copy Box */
-    .ip-copy-box {
-      background: linear-gradient(135deg, rgba(192,57,43,0.2) 0%, rgba(26,10,10,0.8) 100%);
-      border: 2px solid var(--rage-red);
-      border-radius: 12px;
-      padding: 15px 25px;
-      display: inline-flex;
-      align-items: center;
-      gap: 15px;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      margin-top: 20px;
-    }
-    .ip-copy-box:hover {
-      border-color: var(--rage-glow);
-      box-shadow: 0 0 25px rgba(231, 76, 60, 0.4);
-      transform: translateY(-2px);
-    }
-    .ip-copy-box .ip-text {
-      font-family: 'Fredoka One', sans-serif;
-      font-size: 1.5rem;
-      color: #fff;
-      letter-spacing: 2px;
-    }
-    .ip-copy-box .copy-hint {
-      font-size: 0.85rem;
-      color: #999;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-    .ip-copy-box.copied .copy-hint {
-      color: #4caf50;
-    }
-
-    /* Section backgrounds */
-    .dark-section {
-      background: var(--rage-dark) !important;
-    }
-    .darker-section {
-      background: var(--rage-darker) !important;
-    }
-
-    /* Feature cards */
-    .features-section .card-wrapper {
-      color: #eee;
-    }
-    .features-section .card-title {
-      color: #fff !important;
-    }
-    .features-section .mbr-text {
-      color: #ccc !important;
-    }
-    .features-section .icon-box .mbr-iconfont {
-      color: var(--rage-crimson) !important;
-    }
-    .features-section .icon-title {
-      color: #fff !important;
-    }
-    .features-section .icon-text {
-      color: #bbb !important;
-    }
-
-    /* Ranks section */
-    .ranks-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 20px;
-      padding: 20px 0;
-    }
-    .rank-card {
-      background: linear-gradient(180deg, rgba(40,15,15,0.9) 0%, rgba(20,8,8,0.95) 100%);
-      border: 1px solid rgba(192,57,43,0.3);
-      border-radius: 16px;
-      padding: 20px;
-      text-align: center;
-      transition: all 0.4s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .rank-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, transparent, var(--rage-crimson), transparent);
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-    .rank-card:hover {
-      transform: translateY(-8px);
-      border-color: var(--rage-crimson);
-      box-shadow: 0 15px 40px rgba(192,57,43,0.3);
-    }
-    .rank-card:hover::before {
-      opacity: 1;
-    }
-    .rank-card img {
-      width: 120px;
-      height: 120px;
-      object-fit: cover;
-      border-radius: 12px;
-      margin-bottom: 15px;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
-    }
-    .rank-card .rank-name {
-      font-family: 'Fredoka One', sans-serif;
-      font-size: 1.1rem;
-      color: #fff;
-      margin: 0;
-    }
-
-    /* How to join steps */
-    .step-number {
-      color: var(--rage-crimson) !important;
-      font-weight: bold !important;
-    }
-    .features23 .icon-box {
-      background-color: rgba(192,57,43,0.15) !important;
-      border: 2px solid var(--rage-red) !important;
-    }
-    .features23 .item {
-      background: rgba(26,10,10,0.6) !important;
-      border: 1px solid rgba(192,57,43,0.2);
-      border-radius: 12px;
-      transition: all 0.3s ease;
-    }
-    .features23 .item:hover {
-      border-color: var(--rage-crimson);
-      box-shadow: 0 5px 25px rgba(192,57,43,0.2);
-    }
-    .features23 .icon-title, .features23 .mbr-text {
-      color: #ddd !important;
-    }
-
-    /* Gallery section */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 15px;
-    }
-    .gallery-item {
-      border-radius: 12px;
-      overflow: hidden;
-      position: relative;
-      aspect-ratio: 16/9;
-      border: 1px solid rgba(192,57,43,0.2);
-      transition: all 0.3s ease;
-      cursor: pointer;
-    }
-    .gallery-item:hover {
-      border-color: var(--rage-crimson);
-      box-shadow: 0 5px 30px rgba(192,57,43,0.3);
-      transform: scale(1.02);
-    }
-    .gallery-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* Lightbox */
-    .lightbox-overlay {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0,0,0,0.92);
-      z-index: 9999;
-      justify-content: center;
-      align-items: center;
-      cursor: pointer;
-      animation: fadeIn 0.2s ease;
-    }
-    .lightbox-overlay.active {
-      display: flex;
-    }
-    .lightbox-overlay img#lightboxImg {
-      max-width: 90vw !important;
-      max-height: 90vh !important;
-      width: auto !important;
-      height: auto !important;
-      border-radius: 8px;
-      box-shadow: 0 0 40px rgba(192,57,43,0.4);
-      cursor: default;
-      display: block !important;
-      position: relative;
-      z-index: 10001;
-    }
-    .lightbox-close {
-      position: absolute;
-      top: 20px;
-      right: 30px;
-      color: #fff;
-      font-size: 2.5rem;
-      cursor: pointer;
-      line-height: 1;
-      transition: color 0.2s ease;
-      z-index: 10000;
-    }
-    .lightbox-close:hover {
-      color: var(--rage-crimson);
-    }
-    .lightbox-nav {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      color: #fff;
-      font-size: 3rem;
-      cursor: pointer;
-      padding: 10px 20px;
-      user-select: none;
-      transition: color 0.2s ease;
-      z-index: 10000;
-    }
-    .lightbox-nav:hover {
-      color: var(--rage-crimson);
-    }
-    .lightbox-prev { left: 15px; }
-    .lightbox-next { right: 15px; }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    /* Discord CTA */
-    .discord-cta {
-      background: linear-gradient(135deg, var(--rage-dark) 0%, #2c1010 50%, var(--rage-dark) 100%) !important;
-      position: relative;
-      overflow: hidden;
-    }
-    .discord-cta::before {
-      content: '';
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: radial-gradient(ellipse at center, rgba(192,57,43,0.1) 0%, transparent 50%);
-      animation: pulse-bg 4s ease-in-out infinite;
-    }
-    @keyframes pulse-bg {
-      0%, 100% { opacity: 0.5; }
-      50% { opacity: 1; }
-    }
-
-    /* FAQ */
-    .faq-section {
-      background: var(--rage-dark) !important;
-    }
-    .faq-section .card {
-      background: rgba(40,15,15,0.6) !important;
-      border: 1px solid rgba(192,57,43,0.2) !important;
-      border-radius: 8px !important;
-    }
-    .faq-section .card-header {
-      background: transparent !important;
-    }
-    .faq-section .panel-title-edit {
-      color: #eee !important;
-    }
-    .faq-section .panel-text {
-      color: #bbb !important;
-    }
-    .faq-section .sign {
-      color: var(--rage-crimson) !important;
-    }
-    .faq-section .mbr-section-title {
-      color: #fff !important;
-    }
-
-    /* Blockquote */
-    .content7 {
-      background: var(--rage-darker) !important;
-    }
-    .content7 blockquote {
-      border-left: 4px solid var(--rage-crimson) !important;
-      padding-left: 20px;
-    }
-    .content7 .mbr-section-title {
-      color: #fff !important;
-    }
-    .content7 .mbr-text {
-      color: #bbb !important;
-    }
-
-    /* Section titles */
-    .section-title-red {
-      color: #fff !important;
-      text-shadow: 0 0 30px rgba(192,57,43,0.3);
-    }
-    .section-subtitle-red {
-      color: #ccc !important;
-    }
-
-    /* Particles overlay for hero */
-    .fire-particles {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      overflow: hidden;
-    }
-    .fire-particles .particle {
-      position: absolute;
-      width: 4px;
-      height: 4px;
-      background: var(--rage-crimson);
-      border-radius: 50%;
-      opacity: 0;
-      animation: rise 3s ease-in infinite;
-    }
-    .fire-particles .particle:nth-child(1) { left: 10%; animation-delay: 0s; animation-duration: 3s; }
-    .fire-particles .particle:nth-child(2) { left: 25%; animation-delay: 0.5s; animation-duration: 3.5s; }
-    .fire-particles .particle:nth-child(3) { left: 40%; animation-delay: 1s; animation-duration: 2.8s; }
-    .fire-particles .particle:nth-child(4) { left: 55%; animation-delay: 1.5s; animation-duration: 3.2s; }
-    .fire-particles .particle:nth-child(5) { left: 70%; animation-delay: 0.3s; animation-duration: 3.7s; }
-    .fire-particles .particle:nth-child(6) { left: 85%; animation-delay: 0.8s; animation-duration: 2.5s; }
-    .fire-particles .particle:nth-child(7) { left: 15%; animation-delay: 2s; animation-duration: 3.3s; }
-    .fire-particles .particle:nth-child(8) { left: 50%; animation-delay: 1.2s; animation-duration: 3.1s; }
-    .fire-particles .particle:nth-child(9) { left: 75%; animation-delay: 0.7s; animation-duration: 2.9s; }
-    .fire-particles .particle:nth-child(10) { left: 90%; animation-delay: 1.8s; animation-duration: 3.4s; }
-
-    @keyframes rise {
-      0% { bottom: -10%; opacity: 0; transform: scale(1); }
-      20% { opacity: 0.8; }
-      100% { bottom: 110%; opacity: 0; transform: scale(0); }
-    }
-
-    /* Glow divider */
-    .glow-divider {
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--rage-crimson), transparent);
-      border: none;
-      margin: 0;
-      opacity: 0.5;
-    }
-
-    /* Player count badge */
-    .player-count {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(76, 175, 80, 0.15);
-      border: 1px solid rgba(76, 175, 80, 0.4);
-      border-radius: 20px;
-      padding: 6px 16px;
-      margin-bottom: 15px;
-    }
-    .player-count .dot {
-      width: 8px;
-      height: 8px;
-      background: #4caf50;
-      border-radius: 50%;
-      animation: blink 2s ease-in-out infinite;
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
-    }
-    .player-count span {
-      color: #4caf50;
-      font-size: 0.9rem;
-      font-family: 'Jost', sans-serif;
-    }
-
-    /* Features icons override */
-    .features12 {
-      background: var(--rage-darker) !important;
-    }
-
-    /* Overlay for parallax sections */
-    .mbr-overlay {
-      background-color: var(--rage-dark) !important;
-    }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: var(--rage-darker);
-    }
-    ::-webkit-scrollbar-thumb {
-      background: var(--rage-dark-red);
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: var(--rage-crimson);
-    }
-
-    /* Banner */
-    .server-banner {
-      width: 100%;
-      max-width: 468px;
-      border-radius: 8px;
-      border: 1px solid rgba(192,57,43,0.3);
-    }
-  </style>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="site-header.css?v=light-2">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+  <script src="navigation.js" defer></script>
 </head>
 <body>
-
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html" aria-label="RageMines home">
@@ -577,164 +54,91 @@
   </div>
 </header>
 
-<!-- HERO -->
-<section class="header14 cid-tjqpRpO1sc mbr-fullscreen hero-section" id="header14-d" style="min-height: 100vh; display: flex; align-items: center;">
-  <div class="fire-particles">
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-    <div class="particle"></div>
-  </div>
-
-  <div class="container" style="position: relative; z-index: 2;">
-    <div class="row justify-content-center align-items-center">
-      <div class="col-12 col-md-6 image-wrapper text-center mb-4 mb-md-0">
-        <img src="assets/images/server/logo.png" alt="RageMines Logo" style="border-radius: 16px;">
+<main>
+  <section class="intro wrap" aria-labelledby="title">
+    <div class="welcome">
+      <div class="topline"><span class="label">Minecraft BoxPvP</span><span id="status">Checking server…</span></div>
+      <h1 id="title">RageMines</h1>
+      <p>Mine for gear, fight custom bosses and take on other players. Keep your progress with no server resets.</p>
+      <div class="connect">
+        <button class="address" type="button">
+          <span><small>Java Edition</small><strong>play.ragemines.com</strong></span>
+          <span class="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg><span aria-live="polite">Copy</span></span>
+        </button>
+        <button class="address" type="button">
+          <span><small>Bedrock · Port 19132</small><strong>mc.ragemines.com</strong></span>
+          <span class="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg><span aria-live="polite">Copy</span></span>
+        </button>
       </div>
-      <div class="col-12 col-md-6">
-        <div class="text-wrapper">
-          <div class="player-count" id="serverStatus">
-            <div class="dot"></div>
-            <span id="playerCount">Server Online</span>
-          </div>
-          <h1 class="mbr-section-title mbr-fonts-style mb-3 display-1" style="color: #fff;">
-            <strong><span style="color: var(--rage-crimson);">Rage</span>Mines</strong>
-          </h1>
-          <p class="mbr-text mbr-fonts-style display-7" style="color: #ccc; line-height: 1.7;">
-            The ultimate Minecraft <strong style="color: var(--rage-crimson);">BoxPVP</strong> experience. Battle with custom enchants, unlock powerful ranks, fight epic bosses, and dominate the arena. Unleash your rage.
-          </p>
-          <div class="ip-copy-box" onclick="copyIP('java')" id="ipBoxJava">
-            <div>
-              <div class="ip-text">play.ragemines.com</div>
-              <div class="copy-hint" id="copyHintJava">JAVA - CLICK TO COPY</div>
-            </div>
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-          </div>
-          <div class="ip-copy-box" onclick="copyIP('bedrock')" id="ipBoxBedrock" style="margin-left: 0;">
-            <div>
-              <div class="ip-text">mc.ragemines.com</div>
-              <div class="copy-hint" id="copyHintBedrock">BEDROCK (PORT: 19132) - CLICK TO COPY</div>
-            </div>
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-          </div>
-          <p class="mt-2" style="color: #888; font-size: 0.85rem;">Version 1.21.6+ (1.21.8 recommended)</p>
-          <div class="mbr-section-btn mt-3">
-            <a class="btn btn-primary display-4" href="https://discord.gg/AZh5Y2TGWc" target="_blank">Join Discord</a>
-            <a class="btn btn-info-outline display-4" href="wiki.html">Open Wiki</a>
-            <a class="btn btn-info-outline display-4" href="#features">Learn More &gt;</a>
-          </div>
+      <div class="help"><span>Java 1.21.6+ · 1.21.8 recommended</span></div>
+    </div>
+    <div class="tour" role="region" aria-label="World tour">
+      <button class="enlarge" aria-label="Enlarge world screenshot">
+        <img src="assets/images/server/spawn.jpg" alt="Overworld" fetchpriority="high">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg>
+      </button>
+      <div class="caption">
+        <div aria-live="polite"><small>01 / 04</small><strong>Overworld</strong></div>
+        <div class="arrows">
+          <button aria-label="Previous image" data-step="-1"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button aria-label="Next image" data-step="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<hr class="glow-divider">
-
-<!-- WHAT IS RAGEMINES -->
-<section class="features12 features-section cid-tjqffd3dFI" id="features" style="padding: 80px 0;">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-12 col-lg-6">
-        <div class="card-wrapper">
-          <div class="card-box align-left">
-            <h4 class="card-title mbr-fonts-style mb-4 display-2 section-title-red">
-              <strong>What is RageMines?</strong>
-            </h4>
-            <p class="mbr-text mbr-fonts-style mb-4 display-7" style="color: #ccc; line-height: 1.9;">
-              🤺 BoxPvP Server! <strong style="color: var(--rage-crimson);">(NO RESET)</strong><br><br>
-              🌍 Unique world designs<br>
-              🏰 Dungeons & Reforges – stronger gear, harder fights<br>
-              ⚔️ Custom Bosses<br>
-              🗺️ Great Maps<br>
-              👥 Team Ranks – compete with friends or rivals<br>
-              👹 Server Boss – global boosts!<br>
-              💰 Coinflip, Bounties, Order & Auction House (/ah)<br>
-              🤍 Marry someone!<br>
-              🎣 Fishing & Leaderboards – show off your skills<br>
-              🏃 Parkour Challenges – jump, climb, and race<br>
-              🏡 Plots – build your dream space<br><br>
-              <strong style="color: var(--rage-crimson);">🔥 Rage OR Relax — You Choose.</strong>
-            </p>
-          </div>
-        </div>
-      </div>
+  <section class="wrap block" id="features">
+    <div class="heading"><h2>Explore RageMines</h2><a href="wiki.html">Open Wiki <span>→</span></a></div>
+    <div class="guides">
+      <a href="wiki.html#getting-started">
+        <div><img src="assets/images/getting-started/wood-mine.jpg" alt=""></div>
+        <h3>Your first mine <span aria-hidden="true">→</span></h3>
+        <p>Gather wood at spawn, buy starter gear and upgrade your pickaxe.</p>
+      </a>
+      <a href="wiki.html#bosses-mobs">
+        <div><img src="assets/images/server/lobster.jpg" alt=""></div>
+        <h3>Boss fights <span aria-hidden="true">→</span></h3>
+        <p>Meet the bosses, learn their attacks and see what they drop.</p>
+      </a>
+      <a href="wiki.html#dungeons">
+        <div><img src="assets/images/dungeons/medium-flamental-boss.jpg" alt=""></div>
+        <h3>Dungeons <span aria-hidden="true">→</span></h3>
+        <p>Build a team, fight through waves and collect shards for reforges.</p>
+      </a>
     </div>
-  </div>
-</section>
+  </section>
 
-
-
-<hr class="glow-divider">
-
-<!-- GALLERY -->
-<section class="dark-section" id="gallery" style="padding: 80px 0;">
-  <div class="container">
-    <div class="text-center mb-5">
-      <h3 class="mbr-fonts-style display-2 section-title-red"><strong>Screenshots</strong></h3>
-      <p class="mbr-fonts-style display-7 section-subtitle-red mt-2">See RageMines in action.</p>
+  <section class="wrap block" id="gallery">
+    <div class="heading"><h2>Gallery</h2><a href="wiki.html#main-worlds">World guide <span>→</span></a></div>
+    <div class="gallery">
+      <button><img loading="lazy" src="assets/images/server/spawn.jpg" alt="Overworld"></button>
+      <button><img loading="lazy" src="assets/images/worlds/ocean.jpg" alt="Ocean"></button>
+      <button><img loading="lazy" src="assets/images/worlds/inferno.jpg" alt="Inferno"></button>
+      <button><img loading="lazy" src="assets/images/server/oblivion.jpg" alt="Oblivion"></button>
+      <button><img loading="lazy" src="assets/images/server/boss.jpg" alt="Boss fight"></button>
+      <button><img loading="lazy" src="assets/images/server/building.jpg" alt="Building at night"></button>
+      <button><img loading="lazy" src="assets/images/server/oblivion-shot.jpg" alt="Oblivion"></button>
+      <button><img loading="lazy" src="assets/images/server/ninjas.jpg" alt="Ninjas"></button>
+      <button><img loading="lazy" src="assets/images/server/warden.jpg" alt="Warden"></button>
+      <button><img loading="lazy" src="assets/images/server/aether.jpg" alt="Aether"></button>
     </div>
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="assets/images/server/spawn.jpg" alt="RageMines Spawn">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/boss.jpg" alt="Boss Fight">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/oblivion.jpg" alt="Oblivion Arena">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/building.jpg" alt="Building">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/oblivion-shot.jpg" alt="Oblivion">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/ninjas.jpg" alt="Ninjas">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/warden.jpg" alt="Warden">
-      </div>
-      <div class="gallery-item">
-        <img src="assets/images/server/aether.jpg" alt="Aether">
-      </div>
+  </section>
+  <section class="community">
+    <div class="wrap">
+      <div><h2>Find your team</h2><p>Meet other players, join events and follow server updates on Discord.</p></div>
+      <a href="https://discord.gg/AZh5Y2TGWc" target="_blank" rel="noreferrer"><span class="socicon socicon-discord" aria-hidden="true"></span> Join Discord</a>
     </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<hr class="glow-divider">
-
-<!-- DISCORD CTA -->
-<section class="discord-cta" id="discord-cta" style="padding: 100px 0;">
-  <div class="align-center container" style="position: relative; z-index: 2;">
-    <div class="row justify-content-center">
-      <div class="col-12 col-lg-8">
-        <h3 class="mbr-section-title mb-4 mbr-fonts-style display-1" style="color: #fff;">
-          <strong>Join the <span style="color: var(--rage-crimson);">Rage</span></strong>
-        </h3>
-        <p class="mbr-fonts-style display-7 mb-4" style="color: #ccc;">
-          Connect with our community on Discord. Find teammates, join events, report bugs, and stay updated on the latest features and updates.
-        </p>
-        <div class="mbr-section-btn">
-          <a class="btn btn-primary display-4" href="https://discord.gg/AZh5Y2TGWc" target="_blank">
-            <span class="socicon socicon-discord" style="margin-right: 8px;"></span>
-            Join Discord Server
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- FOOTER -->
+<dialog id="viewer" aria-label="Screenshot viewer">
+  <button class="close" aria-label="Close image">×</button>
+  <img alt="">
+  <div class="caption"><strong aria-live="polite"></strong><div class="arrows">
+          <button aria-label="Previous image" data-step="-1"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button aria-label="Next image" data-step="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div></div>
+</dialog>
 <footer class="site-footer">
   <div class="site-footer-inner">
     <div class="site-footer-brand">
@@ -767,157 +171,5 @@
     <p class="site-footer-bottom">© 2026 RageMines. All rights reserved. We do not have affiliation with any real world brands.</p>
   </div>
 </footer>
-
-<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/parallax/jarallax.js"></script>
-<script src="assets/smoothscroll/smooth-scroll.js"></script>
-<script src="assets/ytplayer/index.js"></script>
-<script src="assets/mbr-switch-arrow/mbr-switch-arrow.js"></script>
-<script src="assets/dropdown/js/navbar-dropdown.js"></script>
-<script src="assets/theme/js/script.js?v=nav-fix-2"></script>
-
-<script>
-function copyIP(type) {
-  var ip = type === 'java' ? 'play.ragemines.com' : 'mc.ragemines.com';
-  var box = document.getElementById(type === 'java' ? 'ipBoxJava' : 'ipBoxBedrock');
-  var hint = document.getElementById(type === 'java' ? 'copyHintJava' : 'copyHintBedrock');
-  var originalText = hint.textContent;
-
-  navigator.clipboard.writeText(ip).then(function() {
-    box.classList.add('copied');
-    hint.textContent = 'COPIED!';
-    setTimeout(function() {
-      box.classList.remove('copied');
-      hint.textContent = originalText;
-    }, 2000);
-  });
-}
-
-document.addEventListener('DOMContentLoaded', function() {
-  // Lightbox
-  var lightbox = document.getElementById('lightbox');
-  var lightboxImg = document.getElementById('lightboxImg');
-  var galleryItems = document.querySelectorAll('.gallery-item');
-  var currentIndex = 0;
-  var images = [];
-
-  galleryItems.forEach(function(item, i) {
-    var img = item.querySelector('img');
-    images.push(img.getAttribute('src'));
-    item.addEventListener('click', function() {
-      currentIndex = i;
-      lightboxImg.setAttribute('src', images[currentIndex]);
-      lightbox.classList.add('active');
-    });
-  });
-
-  document.getElementById('lightboxClose').addEventListener('click', function(e) {
-    e.stopPropagation();
-    lightbox.classList.remove('active');
-  });
-
-  lightbox.addEventListener('click', function(e) {
-    if (e.target === lightbox) lightbox.classList.remove('active');
-  });
-
-  document.getElementById('lightboxPrev').addEventListener('click', function(e) {
-    e.stopPropagation();
-    currentIndex = (currentIndex - 1 + images.length) % images.length;
-    lightboxImg.setAttribute('src', images[currentIndex]);
-  });
-
-  document.getElementById('lightboxNext').addEventListener('click', function(e) {
-    e.stopPropagation();
-    currentIndex = (currentIndex + 1) % images.length;
-    lightboxImg.setAttribute('src', images[currentIndex]);
-  });
-
-  document.addEventListener('keydown', function(e) {
-    if (!lightbox.classList.contains('active')) return;
-    if (e.key === 'Escape') lightbox.classList.remove('active');
-    if (e.key === 'ArrowLeft') { currentIndex = (currentIndex - 1 + images.length) % images.length; lightboxImg.src = images[currentIndex]; }
-    if (e.key === 'ArrowRight') { currentIndex = (currentIndex + 1) % images.length; lightboxImg.src = images[currentIndex]; }
-  });
-
-  // Smooth scrolling for nav links
-  document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
-    anchor.addEventListener('click', function(e) {
-      e.preventDefault();
-      var target = document.querySelector(this.getAttribute('href'));
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
-  });
-});
-</script>
-
-<!-- LIGHTBOX -->
-<div class="lightbox-overlay" id="lightbox">
-  <span class="lightbox-close" id="lightboxClose">&times;</span>
-  <span class="lightbox-nav lightbox-prev" id="lightboxPrev">&#8249;</span>
-  <span class="lightbox-nav lightbox-next" id="lightboxNext">&#8250;</span>
-  <img alt="Screenshot" id="lightboxImg">
-</div>
-
-<input name="animation" type="hidden">
-<script>
-  // Live player count via mcstatus.io: pings both servers and sums the online counts.
-  (function () {
-    var badge = document.getElementById('serverStatus');
-    var label = document.getElementById('playerCount');
-    if (!badge || !label) return;
-
-    var HOSTS = ['play.ragemines.com', 'ragemines.minekeep.gg'];
-
-    // Resolve to the server's online count, or null if it's offline/unreachable.
-    function ping(host) {
-      return fetch('https://api.mcstatus.io/v2/status/java/' + host)
-        .then(function (r) { return r.json(); })
-        .then(function (d) {
-          if (d && d.online && d.players && typeof d.players.online === 'number') {
-            return d.players.online;
-          }
-          return null;
-        })
-        .catch(function () { return null; });
-    }
-
-    function update() {
-      Promise.all(HOSTS.map(ping)).then(function (results) {
-        var reachable = results.filter(function (n) { return n !== null; });
-        if (reachable.length < HOSTS.length) {
-          // Only some servers responded — don't show a partial/misleading count.
-          label.textContent = 'Server Online';
-          return;
-        }
-        var total = reachable.reduce(function (a, b) { return a + b; }, 0);
-        label.textContent = total === 1 ? '1 player online' : total + ' players online';
-      });
-    }
-
-    update();
-    // Refresh periodically (API caches ~30-60s, so 60s is plenty).
-    setInterval(update, 60000);
-  })();
-</script>
-<script>
-  (function () {
-    var html = document.documentElement;
-    function reveal() {
-      html.classList.remove('fonts-loading');
-      html.classList.add('fonts-loaded');
-    }
-    if (document.fonts && document.fonts.ready) {
-      // Reveal once fonts are ready, but never wait longer than 2s.
-      Promise.race([
-        document.fonts.ready,
-        new Promise(function (resolve) { setTimeout(resolve, 2000); })
-      ]).then(reveal);
-    } else {
-      reveal();
-    }
-  })();
-</script>
 </body>
 </html>

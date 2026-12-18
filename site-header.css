@@ -3,13 +3,6 @@
   --header-height: var(--site-header-height);
   --site-header-container: 1380px;
   --site-header-scrollbar-gutter: 8px;
-  --site-header-text: #f8f5f6;
-  --site-header-soft: #c9c0c3;
-  --site-header-muted: #8e8387;
-  --site-header-red: #e74c3c;
-  --site-header-red-dark: #c0392b;
-  --site-header-red-bright: #ff6252;
-  --site-header-line: rgba(255, 255, 255, 0.13);
 }
 
 body {
@@ -41,8 +34,8 @@ body.wiki-page {
   inset: 0 auto auto 0;
   width: calc(100vw - var(--site-header-scrollbar-gutter));
   height: var(--site-header-height);
-  border-bottom: 2px solid var(--site-header-red-dark);
-  background: linear-gradient(180deg, rgba(26, 10, 10, 0.95) 0%, rgba(26, 10, 10, 0.85) 100%);
+  border-bottom: 2px solid var(--rule);
+  background: var(--paper);
   backdrop-filter: blur(10px);
 }
 
@@ -70,7 +63,6 @@ body.wiki-page {
   width: 46px;
   height: 46px;
   object-fit: contain;
-  filter: drop-shadow(0 0 14px rgba(231, 76, 60, 0.2));
 }
 
 .site-header .brand-copy {
@@ -79,8 +71,8 @@ body.wiki-page {
 }
 
 .site-header .brand-copy strong {
-  font-family: "Fredoka One", "Fredoka", sans-serif;
-  color: var(--site-header-red-bright);
+  font-family: var(--title-font);
+  color: var(--ink);
   font-size: 24px;
   font-weight: 700;
   letter-spacing: 0;
@@ -96,7 +88,7 @@ body.wiki-page {
 .site-header .header-nav a,
 .site-header .header-nav a:link {
   position: relative;
-  color: var(--site-header-soft);
+  color: var(--copy);
   font-size: 14px;
   font-weight: 600;
   line-height: 1;
@@ -108,7 +100,7 @@ body.wiki-page {
 /* :visited must use a literal color — var()/custom properties are
    not reliably applied inside :visited rules (privacy restrictions). */
 .site-header .header-nav a:visited {
-  color: #c9c0c3;
+  color: #53535c;
 }
 
 .site-header .header-nav a::after {
@@ -118,22 +110,22 @@ body.wiki-page {
   right: 100%;
   bottom: -10px;
   height: 2px;
-  background: var(--site-header-red);
+  background: var(--accent);
   transition: right 180ms ease;
 }
 
 .site-header .header-nav a:hover,
 .site-header .header-nav a:focus-visible,
 .site-header .header-nav a:active {
-  color: #fff;
+  color: var(--ink);
 }
 
 .site-header .header-nav a.is-current {
-  color: var(--site-header-red-bright);
+  color: var(--accent);
 }
 
 .site-header .header-nav a.is-current:visited {
-  color: #ff6252;
+  color: #a54020;
 }
 
 .site-header .header-nav a:hover::after,
@@ -158,7 +150,7 @@ body.wiki-page {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  color: #fff;
+  color: var(--ink);
   font-size: 13px;
   font-weight: 700;
   line-height: 1;
@@ -183,31 +175,31 @@ body.wiki-page {
 
 .site-header .header-button:hover,
 .site-header .header-button:focus-visible {
-  color: #fff;
+  color: var(--ink);
   transform: translateY(-2px);
 }
 
 .site-header .header-button-primary {
-  background: linear-gradient(180deg, var(--site-header-red) 0%, var(--site-header-red-dark) 100%);
+  background: var(--ink);
+  color: white;
   border-color: rgba(255, 255, 255, 0.08);
-  box-shadow: 0 12px 30px rgba(192, 57, 43, 0.23), inset 0 1px rgba(255, 255, 255, 0.12);
 }
 
 .site-header .header-button-primary:hover,
 .site-header .header-button-primary:focus-visible {
-  background: linear-gradient(180deg, var(--site-header-red-bright), #cf3b2d);
-  box-shadow: 0 16px 38px rgba(192, 57, 43, 0.35), inset 0 1px rgba(255, 255, 255, 0.15);
+  background: #35353c;
+  color: white;
 }
 
 .site-header .header-button-ghost {
   background: rgba(255, 255, 255, 0.04);
-  border-color: var(--site-header-line);
+  border-color: var(--rule);
 }
 
 .site-header .header-button-ghost:hover,
 .site-header .header-button-ghost:focus-visible {
-  background: rgba(255, 255, 255, 0.075);
-  border-color: rgba(255, 255, 255, 0.2);
+  background: var(--panel);
+  border-color: var(--rule);
 }
 
 .site-footer,
@@ -216,9 +208,9 @@ body.wiki-page {
 }
 
 .site-footer {
-  border-top: 2px solid var(--site-header-red-dark);
-  background: linear-gradient(180deg, rgba(26, 10, 10, 0.95) 0%, rgba(26, 10, 10, 0.86) 100%);
-  color: var(--site-header-soft);
+  border-top: 2px solid var(--rule);
+  background: var(--paper);
+  color: var(--copy);
   backdrop-filter: blur(10px);
 }
 
@@ -249,7 +241,6 @@ body.wiki-page {
   width: 34px;
   height: 34px;
   object-fit: contain;
-  filter: drop-shadow(0 0 12px rgba(231, 76, 60, 0.22));
   flex: 0 0 auto;
 }
 
@@ -260,8 +251,8 @@ body.wiki-page {
 }
 
 .site-footer-brand strong {
-  color: var(--site-header-red-bright);
-  font-family: "Fredoka One", "Fredoka", sans-serif;
+  color: var(--ink);
+  font-family: var(--title-font);
   font-size: 18px;
   font-weight: 700;
   letter-spacing: 0;
@@ -269,7 +260,7 @@ body.wiki-page {
 
 .site-footer-brand span,
 .site-footer-bottom {
-  color: var(--site-header-muted);
+  color: var(--secondary);
   font-size: 11px;
 }
 
@@ -284,26 +275,26 @@ body.wiki-page {
   justify-content: flex-end;
   flex-wrap: wrap;
   gap: 10px 20px;
-  color: var(--site-header-soft);
+  color: var(--copy);
   font-size: 12px;
   font-weight: 700;
 }
 
 .site-footer-nav a,
 .site-footer-nav a:link {
-  color: var(--site-header-soft);
+  color: var(--copy);
   text-decoration: none;
   transition: color 180ms ease;
 }
 
 .site-footer-nav a:visited {
-  color: #c9c0c3;
+  color: #53535c;
 }
 
 .site-footer-nav a:hover,
 .site-footer-nav a:focus-visible,
 .site-footer-nav a:active {
-  color: #fff;
+  color: var(--ink);
 }
 
 .site-footer-social {
@@ -311,7 +302,7 @@ body.wiki-page {
   align-items: center;
   gap: 8px;
   padding: 6px;
-  border: 1px solid var(--site-header-line);
+  border: 1px solid var(--rule);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.035);
 }
@@ -323,8 +314,8 @@ body.wiki-page {
   border-radius: 6px;
   display: grid;
   place-items: center;
-  background: rgba(231, 76, 60, 0.15);
-  color: #fff;
+  background: var(--panel);
+  color: var(--ink);
   font-size: 16px;
   line-height: 1;
   transition: transform 180ms ease, background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
@@ -333,9 +324,8 @@ body.wiki-page {
 .site-footer-social a:hover,
 .site-footer-social a:focus-visible {
   border-color: rgba(255, 255, 255, 0.16);
-  background: linear-gradient(180deg, var(--site-header-red) 0%, var(--site-header-red-dark) 100%);
-  box-shadow: 0 12px 24px rgba(192, 57, 43, 0.26);
-  color: #fff;
+  background: var(--ink);
+  color: white;
   transform: translateY(-1px);
 }
 
@@ -400,4 +390,45 @@ body.wiki-page {
   .site-footer-nav {
     gap: 10px 16px;
   }
+}
+
+.site-header { width: 100%; border-bottom-width: 1px; }
+.site-header .brand-copy strong { letter-spacing: -.045em; }
+.site-menu-toggle, .site-header .mobile-link, .wiki-sidebar .wiki-site-links { display: none; }
+@media (max-width: 1100px) {
+  .site-header .header-inner { gap: 18px; }
+  .site-header .header-nav { gap: 14px; }
+}
+@media (max-width: 960px) {
+  .site-menu-toggle {
+    display: block;
+    padding: 10px 14px;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 700 14px var(--ui-font);
+    cursor: pointer;
+  }
+  .site-header.menu-open .header-nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    display: grid;
+    gap: 0;
+    background: var(--paper);
+    border-block: 1px solid var(--rule);
+    padding: 8px 18px;
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
+    box-shadow: 0 16px 32px #17171914;
+  }
+  .site-header.menu-open .header-nav a { display: block; padding: 16px 4px; }
+  .site-header.menu-open .header-nav a::after { display: none; }
+  .wiki-sidebar .wiki-site-links { display: grid; grid-template-columns: 1fr 1fr; }
+  .wiki-site-links p { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .site-header .header-actions .header-button { display: none; }
+  .site-header .brand-copy strong { font-size: 21px; }
+  .site-header .brand { gap: 6px; }
 }

@@ -3,11 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-  <script>document.documentElement.className += ' fonts-loading';</script>
-  <style>
-    html.fonts-loading body { opacity: 0; }
-    html.fonts-loaded body { opacity: 1; transition: opacity 0.2s ease-in; }
-  </style>
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -24,62 +19,42 @@
   <link rel="stylesheet" href="assets/socicon/css/styles.css">
   <link rel="stylesheet" href="assets/theme/css/style.css">
   <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fredoka+One:400&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Jost:400,500,600,700,800&display=swap">
-  <link rel="stylesheet" href="site-header.css?v=nav-fix-3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+  <link rel="stylesheet" href="site-header.css?v=light-2">
   <style>
-    :root {
-      --rage-red: #c0392b;
-      --rage-dark-red: #922b21;
-      --rage-crimson: #e74c3c;
-      --rage-dark: #1a0a0a;
-      --rage-darker: #0d0505;
-      --rage-glow: #ff4444;
-    }
 
     html, body { background-color: var(--rage-darker); margin: 0; }
     html { scrollbar-gutter: stable; }
     section { background-color: transparent !important; }
     body {
-      color: #ccc;
-      font-family: 'Jost', sans-serif;
+      color: var(--copy);
+      font-family: var(--ui-font);
       min-height: 100vh;
     }
 
     /* Navbar (matches site) */
     .navbar {
-      background: linear-gradient(180deg, rgba(26,10,10,0.95) 0%, rgba(26,10,10,0.85) 100%) !important;
+      background: var(--paper) !important;
       border-bottom: 2px solid var(--rage-red);
       backdrop-filter: blur(10px);
     }
     .navbar .navbar-caption { color: var(--rage-crimson) !important; font-weight: bold !important; }
-    .navbar .nav-link { color: #ccc !important; transition: color 0.3s ease; }
+    .navbar .nav-link { color: var(--copy) !important; transition: color 0.3s ease; }
     .navbar .nav-link:hover { color: var(--rage-crimson) !important; }
-    .btn-primary, .btn-primary:active {
-      background-color: var(--rage-red) !important;
-      border-color: var(--rage-red) !important;
-      color: #fff !important;
-      box-shadow: 0 0 20px rgba(192, 57, 43, 0.4);
-      transition: all 0.3s ease;
-    }
-    .btn-primary:hover, .btn-primary:focus {
-      background-color: var(--rage-crimson) !important;
-      border-color: var(--rage-crimson) !important;
-      box-shadow: 0 0 30px rgba(231, 76, 60, 0.6);
-    }
+
 
     /* Page header */
     .page-header { text-align: center; padding: 40px 20px 16px; }
     .page-header h1 {
-      font-family: 'Fredoka One', sans-serif;
+      font-family: var(--title-font);
       font-size: 2.5rem;
-      color: #fff;
-      text-shadow: 0 0 30px rgba(192,57,43,0.3);
+      color: var(--ink);
+      text-shadow: none;
       margin: 0;
     }
     .page-header h1 span { color: var(--rage-crimson); }
-    .page-header p { color: #aaa; margin: 10px auto 0; max-width: 620px; line-height: 1.55; }
-    .page-header p strong { color: #fff; }
+    .page-header p { color: var(--copy); margin: 10px auto 0; max-width: 620px; line-height: 1.55; }
+    .page-header p strong { color: var(--ink); }
 
     /* Container */
     .page-container {
@@ -95,16 +70,16 @@
       margin: 8px 0 28px;
     }
     .summary-pill {
-      background: rgba(26,10,10,0.6);
-      border: 1px solid rgba(192,57,43,0.25);
+      background: var(--paper);
+      border: 1px solid var(--rule);
       border-radius: 999px;
       padding: 6px 14px;
       font-size: 0.82rem;
-      color: #aaa;
+      color: var(--copy);
       letter-spacing: 0.4px;
     }
-    .summary-pill strong { color: #fff; font-weight: 600; margin-left: 4px; }
-    .summary-pill .count { color: var(--rage-crimson); font-family: 'Fredoka One', sans-serif; font-size: 0.95rem; margin-right: 4px; }
+    .summary-pill strong { color: var(--ink); font-weight: 600; margin-left: 4px; }
+    .summary-pill .count { color: var(--rage-crimson); font-family: var(--title-font); font-size: 0.95rem; margin-right: 4px; }
 
     /* Controls */
     .controls {
@@ -116,37 +91,37 @@
     .search-wrap { position: relative; flex: 1 1 240px; max-width: 360px; }
     .search-wrap svg {
       position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
-      color: #777; pointer-events: none;
+      color: var(--secondary); pointer-events: none;
     }
     .search-input {
       width: 100%;
-      background: rgba(40,15,15,0.8);
-      border: 1px solid rgba(192,57,43,0.3);
-      color: #eee;
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      color: var(--ink);
       padding: 10px 14px 10px 38px;
       border-radius: 8px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.95rem;
       outline: none;
       transition: border-color 0.2s;
     }
-    .search-input:focus { border-color: var(--rage-crimson); box-shadow: 0 0 10px rgba(231,76,60,0.2); }
-    .search-input::placeholder { color: #777; }
+    .search-input:focus { border-color: var(--rage-crimson); box-shadow: none; }
+    .search-input::placeholder { color: var(--secondary); }
 
     /* WH count selector */
     .wh-count-label {
-      color: #aaa;
+      color: var(--copy);
       font-size: 0.82rem;
       letter-spacing: 0.4px;
       font-weight: 500;
     }
     .wh-count-pills { display: flex; gap: 6px; flex-wrap: wrap; }
     .wh-count-btn {
-      background: rgba(40,15,15,0.7);
+      background: var(--panel);
       border: 1px solid rgba(251,191,36,0.25);
-      color: #bbb;
+      color: var(--copy);
       padding: 6px 14px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.85rem;
       font-weight: 600;
       border-radius: 8px;
@@ -155,19 +130,19 @@
       min-width: 42px;
       font-variant-numeric: tabular-nums;
     }
-    .wh-count-btn:hover { color: #fff; border-color: rgba(251,191,36,0.5); }
+    .wh-count-btn:hover { color: var(--ink); border-color: rgba(251,191,36,0.5); }
     .wh-count-btn.active {
       background: rgba(251,191,36,0.18);
       border-color: rgba(251,191,36,0.65);
-      color: #fbbf24;
-      box-shadow: 0 0 12px rgba(251,191,36,0.18);
+      color: var(--gold);
+      box-shadow: none;
     }
     .wh-count-input {
-      background: rgba(40,15,15,0.7);
+      background: var(--panel);
       border: 1px solid rgba(251,191,36,0.25);
-      color: #eee;
+      color: var(--ink);
       padding: 6px 10px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.85rem;
       font-weight: 600;
       border-radius: 8px;
@@ -176,25 +151,25 @@
       transition: all 0.15s ease;
       font-variant-numeric: tabular-nums;
     }
-    .wh-count-input::placeholder { color: #777; font-weight: 400; }
+    .wh-count-input::placeholder { color: var(--secondary); font-weight: 400; }
     .wh-count-input::-webkit-outer-spin-button,
     .wh-count-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
     .wh-count-input { -moz-appearance: textfield; }
     .wh-count-input:focus,
     .wh-count-input.active {
       border-color: rgba(251,191,36,0.65);
-      color: #fbbf24;
-      box-shadow: 0 0 12px rgba(251,191,36,0.18);
+      color: var(--gold);
+      box-shadow: none;
     }
 
     /* Gear filter pills */
     .gear-filters { display: flex; gap: 6px; flex-wrap: wrap; }
     .gear-btn {
-      background: rgba(40,15,15,0.7);
-      border: 1px solid rgba(192,57,43,0.3);
-      color: #bbb;
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      color: var(--copy);
       padding: 8px 14px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.85rem;
       font-weight: 500;
       border-radius: 8px;
@@ -203,29 +178,29 @@
       letter-spacing: 0.3px;
       display: inline-flex; align-items: center; gap: 6px;
     }
-    .gear-btn:hover { color: #fff; border-color: rgba(231,76,60,0.55); }
+    .gear-btn:hover { color: var(--ink); border-color: rgba(165, 64, 32, 0.264); }
     .gear-btn.active {
-      background: rgba(192,57,43,0.28);
+      background: rgba(165, 64, 32, 0.134);
       border-color: var(--rage-crimson);
-      color: #fff;
-      box-shadow: 0 0 12px rgba(231,76,60,0.25);
+      color: var(--ink);
+      box-shadow: none;
     }
 
     /* Biome tabs */
     .biome-tabs {
       display: flex; gap: 6px;
       flex-wrap: wrap;
-      border-bottom: 1px solid rgba(192,57,43,0.3);
+      border-bottom: 1px solid var(--rule);
       padding: 0 0 12px;
       margin: 18px 0 24px;
     }
     .biome-tab {
       background: transparent;
-      border: 1px solid rgba(192,57,43,0.2);
-      color: #aaa;
+      border: 1px solid var(--rule);
+      color: var(--copy);
       padding: 8px 14px;
       border-radius: 8px;
-      font-family: 'Jost', sans-serif;
+      font-family: var(--ui-font);
       font-size: 0.85rem;
       font-weight: 500;
       cursor: pointer;
@@ -233,11 +208,11 @@
       display: inline-flex; align-items: center; gap: 6px;
       letter-spacing: 0.3px;
     }
-    .biome-tab:hover { color: #fff; border-color: rgba(231,76,60,0.5); }
+    .biome-tab:hover { color: var(--ink); border-color: rgba(165, 64, 32, 0.24); }
     .biome-tab.active {
-      background: rgba(192,57,43,0.28);
+      background: rgba(165, 64, 32, 0.134);
       border-color: var(--rage-crimson);
-      color: #fff;
+      color: var(--ink);
     }
 
     /* Biome section */
@@ -258,18 +233,18 @@
       font-size: 1.4rem;
       width: 36px; height: 36px;
       display: flex; align-items: center; justify-content: center;
-      background: rgba(192,57,43,0.12);
-      border: 1px solid rgba(192,57,43,0.3);
+      background: rgba(165, 64, 32, 0.058);
+      border: 1px solid var(--rule);
       border-radius: 10px;
     }
     .biome-name {
-      font-family: 'Fredoka One', sans-serif;
+      font-family: var(--title-font);
       color: var(--rage-crimson);
       font-size: 1.2rem;
       letter-spacing: 0.4px;
     }
-    .biome-divider { flex: 1; height: 1px; background: rgba(192,57,43,0.18); }
-    .biome-count { color: #777; font-size: 0.78rem; letter-spacing: 0.4px; }
+    .biome-divider { flex: 1; height: 1px; background: rgba(165, 64, 32, 0.086); }
+    .biome-count { color: var(--secondary); font-size: 0.78rem; letter-spacing: 0.4px; }
 
     /* Card grid */
     .card-grid {
@@ -280,8 +255,8 @@
 
     /* Material card */
     .mat-card {
-      background: rgba(26,10,10,0.6);
-      border: 1px solid rgba(192,57,43,0.2);
+      background: var(--paper);
+      border: 1px solid var(--rule);
       border-radius: 12px;
       padding: 14px 16px 12px;
       position: relative;
@@ -289,8 +264,8 @@
     }
     .mat-card:hover {
       transform: translateY(-2px);
-      border-color: rgba(231,76,60,0.55);
-      box-shadow: 0 8px 24px rgba(192,57,43,0.18);
+      border-color: rgba(165, 64, 32, 0.264);
+      box-shadow: 0 8px 24px rgba(165, 64, 32, 0.086);
     }
     .mat-card.row-hidden { display: none; }
 
@@ -299,14 +274,14 @@
       gap: 10px; margin-bottom: 10px;
     }
     .mat-name {
-      font-family: 'Fredoka One', sans-serif;
-      color: #fff;
+      font-family: var(--title-font);
+      color: var(--ink);
       font-size: 1rem;
       line-height: 1.25;
       letter-spacing: 0.2px;
     }
-    .mat-name.special { color: #ddd; }
-    .mat-name.infused { color: #ddd; font-style: italic; font-family: 'Jost', sans-serif; font-weight: 600; }
+    .mat-name.special { color: var(--copy); }
+    .mat-name.infused { color: var(--copy); font-style: italic; font-family: var(--ui-font); font-weight: 600; }
 
 
     /* Gear breakdown row (default state) */
@@ -317,40 +292,41 @@
       margin-bottom: 10px;
     }
     .gear-cell {
+      min-width: 0; overflow-wrap: anywhere;
       display: flex; flex-direction: column; align-items: center;
       gap: 2px;
       padding: 6px 4px;
-      background: rgba(40,15,15,0.45);
-      border: 1px solid rgba(255,255,255,0.04);
+      background: var(--panel);
+      border: 1px solid rgba(23, 23, 25, 0.04);
       border-radius: 6px;
       transition: background 0.15s, border-color 0.15s;
     }
     .gear-cell .gico { font-size: 0.85rem; opacity: 0.7; }
     .gear-cell .gval {
-      color: #eee;
+      color: var(--ink);
       font-size: 0.82rem;
       font-weight: 600;
       font-variant-numeric: tabular-nums;
     }
-    .gear-cell.zero .gval { color: #555; }
+    .gear-cell.zero .gval { color: var(--secondary); }
     .gear-cell.zero { opacity: 0.45; }
-    .gear-cell[data-type="armor"] .gico { color: #cbd5e1; }
-    .gear-cell[data-type="pick"]  .gico { color: #60a5fa; }
-    .gear-cell[data-type="sword"] .gico { color: #f87171; }
-    .gear-cell[data-type="bow"]   .gico { color: #4ade80; }
-    .gear-cell[data-type="tal"]   .gico { color: #c084fc; }
+    .gear-cell[data-type="armor"] .gico { color: var(--copy); }
+    .gear-cell[data-type="pick"]  .gico { color: var(--blue); }
+    .gear-cell[data-type="sword"] .gico { color: var(--accent); }
+    .gear-cell[data-type="bow"]   .gico { color: var(--success); }
+    .gear-cell[data-type="tal"]   .gico { color: var(--violet); }
     /* Clickable to exclude from total */
     .gear-cell:not(.zero) { cursor: pointer; }
-    .gear-cell:not(.zero):hover { background: rgba(192,57,43,0.18); border-color: rgba(231,76,60,0.4); }
-    .gear-cell.gear-off { opacity: 0.35; background: rgba(0,0,0,0.25); }
-    .gear-cell.gear-off .gval { text-decoration: line-through; color: #777; }
+    .gear-cell:not(.zero):hover { background: rgba(165, 64, 32, 0.086); border-color: rgba(165, 64, 32, 0.192); }
+    .gear-cell.gear-off { background: var(--paper); border-style: dashed; border-color: var(--rule); }
+    .gear-cell.gear-off .gval { text-decoration: line-through; color: var(--secondary); }
     .gear-cell.gear-off .gico { filter: grayscale(0.7); opacity: 0.4; }
 
     /* Focused single-gear view */
     .gear-focus {
       display: none;
-      background: linear-gradient(135deg, rgba(192,57,43,0.2) 0%, rgba(40,15,15,0.6) 100%);
-      border: 1px solid rgba(231,76,60,0.45);
+      background: linear-gradient(135deg, rgba(165, 64, 32, 0.096) 0%, var(--panel) 100%);
+      border: 1px solid rgba(165, 64, 32, 0.216);
       border-radius: 8px;
       padding: 10px 12px;
       margin-bottom: 10px;
@@ -360,24 +336,24 @@
       gap: 8px;
     }
     .gear-focus .focus-label {
-      color: #f7dcd6;
+      color: var(--ink);
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       font-weight: 600;
     }
     .gear-focus .focus-val {
-      font-family: 'Fredoka One', sans-serif;
-      color: #fff;
+      font-family: var(--title-font);
+      color: var(--ink);
       font-size: 1.4rem;
-      text-shadow: 0 0 14px rgba(231,76,60,0.4);
+      text-shadow: none;
     }
     .gear-focus .focus-stacks {
-      color: #ccc;
+      color: var(--copy);
       font-size: 0.78rem;
       margin-top: 2px;
     }
-    .gear-focus .focus-stacks strong { color: #fff; font-family: 'Fredoka One', sans-serif; font-weight: 400; font-size: 0.92rem; margin: 0 2px; }
+    .gear-focus .focus-stacks strong { color: var(--ink); font-family: var(--title-font); font-weight: 400; font-size: 0.92rem; margin: 0 2px; }
     .mat-card.focused .gear-row { display: none; }
     .mat-card.focused .gear-focus { display: block; }
     .mat-card.focused .total-line { display: none; }
@@ -387,29 +363,29 @@
       display: flex; align-items: baseline; justify-content: space-between;
       gap: 8px;
       padding-top: 9px;
-      border-top: 1px solid rgba(192,57,43,0.18);
+      border-top: 1px solid var(--rule);
     }
     .total-line .stacks {
-      color: #ccc;
+      color: var(--copy);
       font-size: 0.82rem;
       font-variant-numeric: tabular-nums;
     }
-    .total-line .stacks strong { color: #fff; font-weight: 600; }
+    .total-line .stacks strong { color: var(--ink); font-weight: 600; }
     .total-line .total-val {
-      color: #fff;
+      color: var(--ink);
       font-weight: 700;
       font-size: 0.95rem;
       font-variant-numeric: tabular-nums;
     }
     .total-line .total-val .raw-label {
-      color: #888;
+      color: var(--secondary);
       font-weight: 400;
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       margin-right: 4px;
     }
-    .total-line .total-val.big { color: #ffd0c8; text-shadow: 0 0 10px rgba(231,76,60,0.3); }
+    .total-line .total-val.big { color: var(--accent); text-shadow: none; }
 
     /* World Head info (always visible) */
     .wh-block {
@@ -419,13 +395,13 @@
       border: 1px solid rgba(251,191,36,0.16);
       border-radius: 6px;
       font-size: 0.78rem;
-      color: #ddd;
+      color: var(--copy);
       line-height: 1.5;
     }
     .wh-block .wh-block-label {
       display: flex; align-items: center; gap: 6px;
       font-size: 0.68rem;
-      color: #fbbf24;
+      color: var(--gold);
       text-transform: uppercase;
       letter-spacing: 0.7px;
       font-weight: 600;
@@ -434,32 +410,33 @@
     }
     .wh-block .wh-row { display: flex; justify-content: space-between; gap: 8px; }
     .wh-block .wh-row + .wh-row { margin-top: 2px; }
-    .wh-block .wh-row span:first-child { color: #aaa; }
-    .wh-block .wh-row strong { color: #fbbf24; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .wh-block .wh-row span:first-child { color: var(--copy); }
+    .wh-block .wh-row strong { color: var(--gold); font-weight: 600; font-variant-numeric: tabular-nums; }
 
     /* Empty state */
     .no-results {
       display: none;
       text-align: center;
       padding: 60px 20px;
-      color: #777;
+      color: var(--secondary);
       font-size: 1rem;
     }
+    #clear-materials { padding: 8px 12px; border: 1px solid var(--rule); background: white; color: var(--accent); border-radius: 8px; }
     .no-results.visible { display: block; }
 
     /* Info banner about World Heads */
     .info-banner {
-      background: rgba(26,10,10,0.6);
-      border: 1px solid rgba(192,57,43,0.2);
+      background: var(--paper);
+      border: 1px solid var(--rule);
       border-left: 3px solid var(--rage-crimson);
       border-radius: 8px;
       padding: 12px 16px;
       margin: 0 0 22px;
       font-size: 0.88rem;
-      color: #bbb;
+      color: var(--copy);
       line-height: 1.55;
     }
-    .info-banner strong { color: #fff; }
+    .info-banner strong { color: var(--ink); }
     .info-banner .info-icon { color: var(--rage-crimson); margin-right: 6px; font-weight: 700; }
 
     /* Scrollbar */
@@ -475,14 +452,14 @@
       gap: 10px;
       margin: 14px 0 0;
       padding: 7px 16px;
-      background: linear-gradient(135deg, rgba(192,57,43,0.18) 0%, rgba(26,10,10,0.7) 100%);
-      border: 1px solid rgba(231,76,60,0.4);
+      background: linear-gradient(135deg, rgba(165, 64, 32, 0.086) 0%, var(--paper) 100%);
+      border: 1px solid rgba(165, 64, 32, 0.192);
       border-radius: 999px;
       font-size: 0.85rem;
-      color: #eee;
+      color: var(--ink);
     }
     .creator-credit .credit-label {
-      color: #aaa;
+      color: var(--copy);
       text-transform: uppercase;
       letter-spacing: 1px;
       font-size: 0.7rem;
@@ -495,9 +472,9 @@
     }
     .creator-credit .credit-name code,
     .creator-credit .credit-copy {
-      font-family: 'Jost', monospace;
+      font-family: var(--ui-font);
       color: var(--rage-crimson);
-      background: rgba(192,57,43,0.18);
+      background: rgba(165, 64, 32, 0.086);
       padding: 2px 8px;
       border: 0;
       border-radius: 5px;
@@ -512,8 +489,8 @@
     }
     .creator-credit .credit-copy:hover,
     .creator-credit .credit-copy:focus-visible {
-      color: #fff;
-      background: rgba(231,76,60,0.28);
+      color: var(--ink);
+      background: rgba(165, 64, 32, 0.134);
       outline: none;
     }
     .creator-credit .credit-copy::after {
@@ -523,10 +500,10 @@
       left: 50%;
       bottom: calc(100% + 8px);
       padding: 5px 8px;
-      border: 1px solid rgba(231,76,60,0.35);
+      border: 1px solid var(--rule);
       border-radius: 6px;
-      background: rgba(13,5,5,0.96);
-      color: #eee;
+      background: var(--paper);
+      color: var(--ink);
       font-size: 0.72rem;
       font-weight: 700;
       line-height: 1;
@@ -551,6 +528,8 @@
       .gear-btn { padding: 7px 11px; font-size: 0.8rem; }
     }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
 
@@ -604,19 +583,19 @@
 
   <div class="summary">
     <span class="summary-pill"><span class="count" id="sumTotal">—</span> materials</span>
-    <span class="summary-pill"><span class="count">11</span> biomes</span>
-    <span class="summary-pill">Showing<strong id="sumShowing">—</strong></span>
+    <span class="summary-pill"><span class="count" id="biomeCount"></span> biomes</span>
+    <span class="summary-pill">Showing <strong aria-live="polite" id="sumShowing">—</strong></span>
   </div>
 
   <div class="info-banner">
     <span class="info-icon">ℹ</span>
-    <strong>Tip:</strong> Click a gear filter to focus on what you need for that piece. <strong>World Heads</strong> are the biome-specific player heads (Overworld / Sakura / Desert / Oblivion). Use the <strong>World Heads</strong> selector below to scale every card to how many heads you're crafting — both per-head and total stay visible.
+    Choose a gear type to see its requirements. In <strong>All</strong>, select an item icon to exclude it from that material’s total. Set <strong>World Heads</strong> to 0 for gear only.
   </div>
 
   <div class="controls">
     <div class="search-wrap">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input id="searchInput" class="search-input" type="text" placeholder="Search materials…" autocomplete="off">
+      <input id="searchInput" class="search-input" type="search" aria-label="Search materials" placeholder="Search materials…" autocomplete="off">
     </div>
     <div class="gear-filters" id="gearFilters">
       <button class="gear-btn active" data-filter="all">All</button>
@@ -636,13 +615,13 @@
       <button class="wh-count-btn" data-count="2">2</button>
       <button class="wh-count-btn" data-count="4">4</button>
       <button class="wh-count-btn" data-count="8">8</button>
-      <input type="number" class="wh-count-input" id="whCountInput" min="1" max="9999" placeholder="custom" inputmode="numeric">
+      <input type="number" class="wh-count-input" id="whCountInput" aria-label="Custom World Head count" min="0" max="9999" placeholder="custom" inputmode="numeric">
     </div>
   </div>
 
   <div class="biome-tabs" id="biomeTabs"></div>
   <div id="sections"></div>
-  <div id="noResults" class="no-results">No materials match your search.</div>
+  <div id="noResults" class="no-results">No materials match. <button id="clear-materials">Clear filters</button></div>
 </div>
 
 <footer class="site-footer">
@@ -668,9 +647,6 @@
   </div>
 </footer>
 
-<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/dropdown/js/navbar-dropdown.js"></script>
-<script src="assets/theme/js/script.js?v=nav-fix-2"></script>
 
 <script>
 const INFUSED_MATERIAL_DROP_YIELDS = {
@@ -974,10 +950,10 @@ BIOMES.forEach(b => {
       const title = dropYield
         ? bossDropTitle(g.label, displayValue, rawValue, item.infusedMaterial, dropYield)
         : `${g.label}: ${fmtNum(rawValue)}`;
-      return `<div class="gear-cell${zero?' zero':''}" data-type="${g.key}" title="${title}">
+      return `<button type="button" ${zero ? 'disabled' : 'aria-pressed="true"'} aria-label="${item.m}, ${title}" class="gear-cell${zero?' zero':''}" data-type="${g.key}" title="${title}">
         <span class="gico">${g.icon}</span>
         <span class="gval">${zero ? '—' : fmtNum(displayValue)}</span>
-      </div>`;
+      </button>`;
     }).join('');
 
     // Pre-render each gear's focus block; we'll switch which is visible.
@@ -991,7 +967,7 @@ BIOMES.forEach(b => {
         <div class="focus-row">
           <div>
             <div class="focus-label">${g.icon} ${g.label} needs</div>
-            <div class="focus-stacks">≈ <strong>${stackStr(displayValue)}</strong> ${rawValue ? '' : '<em style="color:#888">— not used</em>'}</div>
+            <div class="focus-stacks">≈ <strong>${stackStr(displayValue)}</strong> ${rawValue ? '' : '<em style="color:var(--secondary)">— not used</em>'}</div>
           </div>
           <div class="focus-val">${fmtNum(displayValue)}</div>
         </div>
@@ -1032,7 +1008,7 @@ BIOMES.forEach(b => {
       if (cell.classList.contains('zero')) return;
       cell.title = (cell.title || '') + ' — click to toggle';
       cell.addEventListener('click', () => {
-        cell.classList.toggle('gear-off');
+        cell.setAttribute('aria-pressed', String(!cell.classList.toggle('gear-off')));
         updateCardTotal(card);
       });
     });
@@ -1112,10 +1088,19 @@ function updateWHTotals() {
 
 const whCountInput = document.getElementById('whCountInput');
 
+function markActive(selector, current) {
+  document.querySelectorAll(selector).forEach(button => {
+    button.classList.toggle('active', button === current);
+    button.setAttribute('aria-pressed', String(button === current));
+  });
+}
+for (const selector of ['.gear-btn', '.biome-tab', '.wh-count-btn']) {
+  markActive(selector, document.querySelector(selector + '.active'));
+}
 document.querySelectorAll('.wh-count-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     whCount = parseInt(btn.dataset.count, 10);
-    document.querySelectorAll('.wh-count-btn').forEach(b => b.classList.toggle('active', b === btn));
+    markActive('.wh-count-btn', btn);
     whCountInput.classList.remove('active');
     whCountInput.value = '';
     updateWHTotals();
@@ -1123,24 +1108,30 @@ document.querySelectorAll('.wh-count-btn').forEach(btn => {
 });
 
 whCountInput.addEventListener('input', () => {
-  const v = parseInt(whCountInput.value, 10);
-  if (!Number.isFinite(v) || v <= 0) return;
-  whCount = v;
-  document.querySelectorAll('.wh-count-btn').forEach(b => b.classList.remove('active'));
+  if (!whCountInput.value || !whCountInput.validity.valid) return;
+  whCount = whCountInput.valueAsNumber;
+  markActive('.wh-count-btn', null);
   whCountInput.classList.add('active');
   updateWHTotals();
+});
+whCountInput.addEventListener('blur', () => {
+  whCountInput.value = whCountInput.classList.contains('active') ? whCount : '';
 });
 
 function switchBiome(id) {
   activeBiome = id;
-  document.querySelectorAll('.biome-tab').forEach(t => t.classList.toggle('active', t.dataset.biome === id));
+  const url = new URL(location.href);
+  if (id === 'all') url.searchParams.delete('biome');
+  else url.searchParams.set('biome', id);
+  if (location.protocol.startsWith('http')) history.replaceState(null, '', url);
+  markActive('.biome-tab', document.querySelector(`.biome-tab[data-biome=${id}]`));
   applyFilters();
 }
 
 document.querySelectorAll('.gear-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     activeGear = btn.dataset.filter;
-    document.querySelectorAll('.gear-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === activeGear));
+    markActive('.gear-btn', btn);
     applyFilters();
   });
 });
@@ -1238,25 +1229,18 @@ function applyFilters() {
   document.getElementById('noResults').classList.toggle('visible', showing === 0);
 }
 
+document.querySelector('#clear-materials').onclick = () => {
+  const search = document.querySelector('#searchInput');
+  searchQ = search.value = '';
+  activeGear = 'all';
+  markActive('.gear-btn', document.querySelector('[data-filter="all"]'));
+  switchBiome('all');
+  search.focus();
+};
+document.querySelector('#biomeCount').textContent = BIOMES.length;
+const initialBiome = new URLSearchParams(location.search).get('biome');
 updateWHTotals();
-applyFilters();
-</script>
-<script>
-  (function () {
-    var html = document.documentElement;
-    function reveal() {
-      html.classList.remove('fonts-loading');
-      html.classList.add('fonts-loaded');
-    }
-    if (document.fonts && document.fonts.ready) {
-      Promise.race([
-        document.fonts.ready,
-        new Promise(function (resolve) { setTimeout(resolve, 2000); })
-      ]).then(reveal);
-    } else {
-      reveal();
-    }
-  })();
+switchBiome(BIOMES.some(b => b.id === initialBiome) ? initialBiome : 'all');
 </script>
 </body>
 </html>
