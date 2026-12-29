@@ -1,6 +1,23 @@
 // Reuse the desktop links so the two menus stay in sync.
 (() => {
   const header = document.querySelector('.site-header');
+  const servers = header.querySelector('.server-switcher');
+  servers.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && servers.open) {
+      event.stopPropagation();
+      servers.open = false;
+      servers.querySelector('summary').focus();
+    }
+  });
+  for (const type of ['click', 'focusin']) {
+    document.addEventListener(type, event => {
+      if (!servers.contains(event.target)) servers.open = false;
+    });
+  }
+
+  // The wiki has its own mobile sidebar.
+  if (header.querySelector('.menu-toggle')) return;
+
   const nav = header.querySelector('.header-nav');
   const actions = header.querySelector('.header-actions');
   const toggle = document.createElement('button');
@@ -18,6 +35,7 @@
   }
   actions.append(toggle);
   function setMenu(open) {
+    if (open) servers.open = false;
     header.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.textContent = open ? 'Close' : 'Menu';
@@ -33,7 +51,7 @@
   for (const type of ['click', 'focusin']) {
     document.addEventListener(type, event => {
       if (!header.classList.contains('menu-open')) return;
-      if (!header.contains(event.target) || (type === 'click' && event.target.closest('a'))) setMenu(false);
+      if (servers.contains(event.target) || !header.contains(event.target) || (type === 'click' && event.target.closest('a'))) setMenu(false);
     });
   }
   matchMedia('(max-width: 960px)').addEventListener('change', () => setMenu(false));

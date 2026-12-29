@@ -98,3 +98,24 @@ body:has(dialog[open]) { overflow: hidden; }
   .heading a { font-size: 13px; }
   .heading { flex-wrap: wrap; }
 }
+
+.server-promo {
+  display: grid;
+  grid-template-columns: 36% 1fr;
+  align-items: center;
+  margin-bottom: 58px;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.server-promo img { height: 100%; min-height: 0; aspect-ratio: 16/9; }
+.server-promo div { padding: clamp(24px, 3.5vw, 48px); }
+.server-promo h2 { margin: 6px 0 10px; }
+.server-promo p { max-width: 52ch; }
+.server-promo strong { display: inline-block; margin-top: 16px; color: var(--accent); }
+.server-promo:hover, .server-promo:focus-visible { background: var(--panel); }
+.server-promo:hover strong { text-decoration: underline; }
+@media (max-width: 760px) {
+  .server-promo { grid-template-columns: 1fr; margin-bottom: 30px; }
+  .server-promo img { height: auto; }
+}
